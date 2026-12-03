@@ -1,19 +1,7 @@
 {
-  "executadoEm": "2026-12-02T10:31:16.497Z",
+  "executadoEm": "2026-12-03T14:49:53.613Z",
   "totalProdutos": 12,
   "relatorio": [
-    {
-      "id": 1,
-      "nome": "Creatina Monohidratada 250g Growth Supplements - Sem sabor em Pó",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 37,90",
-          "para": "R$ 39,90"
-        }
-      ]
-    },
     {
       "id": 2,
       "nome": "Console Playstation®5 Slim Digital - Pacote Astro Bot E Gran Turismo 7 - Branco",
@@ -21,20 +9,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 5799,00",
-          "para": "R$ 6890,00"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "nome": "Sacos A Vácuo Kit 10 Unidades Com Bomba Reutilizável",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 56,98",
-          "para": "R$ 59,99"
+          "de": "R$ 6890,00",
+          "para": "R$ 6999,00"
         }
       ]
     },
@@ -45,20 +21,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 832,91",
-          "para": "R$ 1008,00"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "nome": "Jogo De Cama Casal Padrão 3 Peças Fronha Ponto Palito C/ Elástico 400 Fios Toque Acetinado",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 42,73",
-          "para": "R$ 44,98"
+          "de": "R$ 1008,00",
+          "para": "R$ 1423,00"
         }
       ]
     },
@@ -69,32 +33,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 34,10",
-          "para": "R$ 35,90"
-        }
-      ]
-    },
-    {
-      "id": 7,
-      "nome": "Kit 3 Camisas Regatas Dry-fit Masculina Sandrini Academia",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 56,99",
-          "para": "R$ 59,99"
-        }
-      ]
-    },
-    {
-      "id": 10,
-      "nome": "Kit 5 Camisa Masculina Termica Academia Dry Fit Malha Fria",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 64,50",
-          "para": "R$ 67,90"
+          "de": "R$ 35,90",
+          "para": "R$ 35,99"
         }
       ]
     },
@@ -104,26 +44,9 @@
       "status": "atualizado",
       "mudancas": [
         {
-          "campo": "precoPor",
-          "de": "R$ 50,76",
-          "para": "R$ 54,00"
-        },
-        {
           "campo": "precoDe",
-          "de": "R$ 54,00",
-          "para": "R$ 59,90"
-        }
-      ]
-    },
-    {
-      "id": 12,
-      "nome": "Calça Jeans Wide Leg Feminina Cintura Alta Sem Lycra Stillge",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 58,57",
-          "para": "R$ 62,90"
+          "de": "R$ 59,90",
+          "para": "R$ 105,90"
         }
       ]
     }
