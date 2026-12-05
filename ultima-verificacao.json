@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-12-04T20:34:18.189Z",
+  "executadoEm": "2026-12-05T20:09:54.443Z",
   "totalProdutos": 12,
   "relatorio": [
     {
@@ -9,8 +9,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 6999,00",
-          "para": "R$ 6300,00"
+          "de": "R$ 6300,00",
+          "para": "R$ 6174,00"
         }
       ]
     },
@@ -21,37 +21,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 1423,00",
-          "para": "R$ 793,02"
-        }
-      ]
-    },
-    {
-      "id": 8,
-      "nome": "Kit 2 Capas Impermeável Protetora Banco Carro Mecânico",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 60,95",
-          "para": "R$ 89,12"
-        },
-        {
-          "campo": "precoDe",
-          "de": "R$ 89,12",
-          "para": null
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "nome": "Gel De Limpeza Principia Ácido Salicílico + Glicerina 350g",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoDe",
-          "de": "R$ 105,90",
-          "para": "R$ 59,19"
+          "de": "R$ 793,02",
+          "para": "R$ 1029,00"
         }
       ]
     }
