@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-12-05T20:09:54.443Z",
+  "executadoEm": "2026-12-06T20:10:36.425Z",
   "totalProdutos": 12,
   "relatorio": [
     {
@@ -9,8 +9,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 6300,00",
-          "para": "R$ 6174,00"
+          "de": "R$ 6174,00",
+          "para": "R$ 6300,00"
         }
       ]
     },
@@ -21,8 +21,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 793,02",
-          "para": "R$ 1029,00"
+          "de": "R$ 1029,00",
+          "para": "R$ 885,71"
         }
       ]
     }
