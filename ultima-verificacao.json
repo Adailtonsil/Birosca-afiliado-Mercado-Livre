@@ -1,16 +1,28 @@
 {
-  "executadoEm": "2026-12-08T01:40:32.672Z",
+  "executadoEm": "2026-12-08T23:22:43.082Z",
   "totalProdutos": 12,
   "relatorio": [
     {
-      "id": 2,
-      "nome": "Console Playstation®5 Slim Digital - Pacote Astro Bot E Gran Turismo 7 - Branco",
+      "id": 1,
+      "nome": "Creatina Monohidratada 250g Growth Supplements - Sem sabor em Pó",
       "status": "atualizado",
       "mudancas": [
         {
-          "campo": "precoPor",
-          "de": "R$ 6300,00",
-          "para": "R$ 5999,00"
+          "campo": "precoDe",
+          "de": "R$ 64,90",
+          "para": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Sacos A Vácuo Kit 10 Unidades Com Bomba Reutilizável",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoDe",
+          "de": "R$ 109,99",
+          "para": null
         }
       ]
     },
@@ -20,9 +32,9 @@
       "status": "atualizado",
       "mudancas": [
         {
-          "campo": "precoPor",
-          "de": "R$ 885,71",
-          "para": "R$ 896,01"
+          "campo": "precoDe",
+          "de": "R$ 1599,00",
+          "para": null
         }
       ]
     },
@@ -32,9 +44,81 @@
       "status": "atualizado",
       "mudancas": [
         {
-          "campo": "precoPor",
-          "de": "R$ 44,98",
-          "para": "R$ 34,98"
+          "campo": "precoDe",
+          "de": "R$ 78,98",
+          "para": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "Kit 2 Travesseiros 45x65 Antialérgico Lavável Fibra Siliconada Toque de Pluma",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoDe",
+          "de": "R$ 63,20",
+          "para": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Kit 3 Camisas Regatas Dry-fit Masculina Sandrini Academia",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoDe",
+          "de": "R$ 128,91",
+          "para": null
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "nome": "Ventilador Teto Arno Branco 3 Pás Contro. Remoto Vx13",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoDe",
+          "de": "R$ 799,99",
+          "para": null
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "Kit 5 Camisa Masculina Termica Academia Dry Fit Malha Fria",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoDe",
+          "de": "R$ 159,00",
+          "para": null
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "nome": "Gel De Limpeza Principia Ácido Salicílico + Glicerina 350g",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoDe",
+          "de": "R$ 59,19",
+          "para": null
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "nome": "Calça Jeans Wide Leg Feminina Cintura Alta Sem Lycra Stillge",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoDe",
+          "de": "R$ 109,99",
+          "para": null
         }
       ]
     }
