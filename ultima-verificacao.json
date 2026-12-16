@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-12-16T15:48:08.465Z",
+  "executadoEm": "2026-12-16T20:57:08.071Z",
   "totalProdutos": 24,
   "relatorio": [
     {
@@ -8,179 +8,9 @@
       "status": "atualizado",
       "mudancas": [
         {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "50% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 16,
-      "nome": "Termômetro Infravermelho Sem Contato Digital Medição Rápida Alta Precisão Display Lcd Memória Alarme Sensor Ordertech",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "25% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 13,
-      "nome": "Massageador Pistola Elétrica Profissional Muscular Portátil Aparelho Fisioterapia Corporal, 6 Velocidades 4 Cabeças De Massagem - Micgeek",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoDe",
-          "de": null,
-          "para": "R$ 59,90"
-        }
-      ]
-    },
-    {
-      "id": 14,
-      "nome": "Kit Saúde Combo 3 Em 1 Aparelho Pressão Oxímetro Termômetro",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "precoDe",
-          "de": null,
-          "para": "R$ 298,94"
-        }
-      ]
-    },
-    {
-      "id": 18,
-      "nome": "Frigideira de Cerâmica Luxena 24cm Antiaderente Para Indução e Fogão a Gás Não Gruda Sem Óleo Cor Cinza",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "60% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 19,
-      "nome": "Mini Aspirador De Pó Portátil Recarregável Soprador Usb Automotivo 3em1 Sem Fio Premium Vácuo Limpeza Carro Multifuncional Casa Dr Hank",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "46% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 17,
-      "nome": "Cortador Fatiador Ralador De Legumes 16 Em 1 Multifuncional",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "33% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 20,
-      "nome": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "57% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 21,
-      "nome": "Manta Microfibra Casal Macia Quentinha Antialérgica Cereja",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "40% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 25,
-      "nome": "Lanterna A Verdadeira Mais Forte Do Mundo Tática Alcance 3km Super Potente Recarregável Led Alta Potência Zoom Telescópico Usb-c Profissional Militar Camping Pesca Trilha Emergência",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "76% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "nome": "Kit de Pesca Completo Pescamping com Vara Telescópica de 1.7 m e Molinete",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "58% OFF",
-          "para": "Desconto expirou"
+          "campo": "precoPor",
+          "de": "R$ 105,20",
+          "para": "R$ 99,99"
         }
       ]
     },
@@ -190,94 +20,9 @@
       "status": "atualizado",
       "mudancas": [
         {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "56% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 22,
-      "nome": "Kit Tábua De Churrasco Personalizada Nome Com Garfo E Faca",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "desconto",
-          "de": "24% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "nome": "Compressor Portátil Car Air Pump Digital Com Visor Para Carro Moto Bike Calibrador De Pneu Multifuncional",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "62% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 27,
-      "nome": "Suporte De Celular Veicular Automotivo Universal Ajustável Com Ventosa Painel Vidro Parabrisa Para Gps Encaixe Giratório Articulado Com Trava Automática Anti Queda Para Carro Caminhão Dtimp",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "54% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 28,
-      "nome": "Carregador Portátil Power Bank Turbo 20000mah Universal Para iPhone Samsung Motorola Xiaomi 20w Com Display Digital Cor Branco Dtimp",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "50% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 29,
-      "nome": "Kit Carregador Veicular Turbo de 87,5W com Cabo USB-C para Carro e Caminhão",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "13% OFF",
-          "para": "Desconto expirou"
+          "campo": "precoPor",
+          "de": "R$ 27,99",
+          "para": "R$ 38,95"
         }
       ]
     },
@@ -287,60 +32,9 @@
       "status": "atualizado",
       "mudancas": [
         {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "56% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 33,
-      "nome": "Escova Secadora Keratin, Mondial, 1300W - ES-11-BI Bivolt",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "desconto",
-          "de": "51% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 32,
-      "nome": "Kit Protetor Solar Facial L'Oréal Paris Expertise Antirrugas FPS 60, 40g",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "37% OFF",
-          "para": "Desconto expirou"
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "nome": "L'Oréal Paris Revitalift Hialurônico Kit Skincare Anti-Idade, com Sérum Preenchedor 30ml + Creme Facial Noturno, Ácido Hialurônico para Hidratação e Redução de Rugas 49g",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "frete",
-          "de": "Frete grátis acima de R$ 19",
-          "para": "Frete grátis"
-        },
-        {
-          "campo": "desconto",
-          "de": "34% OFF",
-          "para": "Desconto expirou"
+          "campo": "precoPor",
+          "de": "R$ 78,99",
+          "para": "R$ 75,44"
         }
       ]
     }
