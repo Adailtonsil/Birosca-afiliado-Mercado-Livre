@@ -6,8 +6,8 @@
     "checkout": "https://meli.la/2XDfVgn",
     "precoDe": "R$ 210,40",
     "precoPor": "R$ 105,20",
-    "desconto": "50% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Neoprene",
@@ -33,8 +33,8 @@
     "checkout": "https://meli.la/1u29QDY",
     "precoDe": "R$ 39,99",
     "precoPor": "R$ 29,68",
-    "desconto": "25% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "32–45 °C",
@@ -73,7 +73,8 @@
     "detalhesHtml": "<h2>Descrição</h2><p>Massageador elétrico portátil em formato de pistola, com 6 velocidades e 4 cabeças de massagem intercambiáveis para diferentes regiões do corpo.</p><p>É um dos mais vendidos da categoria, com mais de 100 mil unidades vendidas. Prático para usar em casa depois do trabalho, da caminhada ou do treino, sem precisar de outra pessoa para massagear costas, ombros e pernas.</p><p>Confira no anúncio as opções de cor e o conteúdo da caixa antes de finalizar a compra.</p>",
     "categoria": "Saúde e bem-estar",
     "comissao": 12,
-    "selo": "MAIS VENDIDO · +100 mil vendidos"
+    "selo": "MAIS VENDIDO · +100 mil vendidos",
+    "precoDe": "R$ 59,90"
   },
   {
     "id": 14,
@@ -82,7 +83,7 @@
     "checkout": "https://meli.la/2e4y8G4",
     "precoPor": "R$ 78,99",
     "desconto": "Desconto expirou",
-    "frete": "Frete grátis acima de R$ 19",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Braçadeira 22–32 cm",
@@ -98,7 +99,8 @@
     "detalhesHtml": "<h2>Descrição</h2><p>Kit de cuidados em casa com três aparelhos: medidor de pressão arterial, oxímetro de dedo e termômetro.</p><p>Uma combinação prática para acompanhar a saúde da família no dia a dia, especialmente para quem já faz controle regular da pressão. Guarde tudo junto e tenha os aparelhos à mão quando precisar.</p><p>Aparelhos de medição doméstica não substituem acompanhamento médico. Confira as especificações de cada item no anúncio.</p>",
     "categoria": "Saúde e bem-estar",
     "comissao": 12,
-    "selo": "MAIS BUSCADO · +1.000 vendidos"
+    "selo": "MAIS BUSCADO · +1.000 vendidos",
+    "precoDe": "R$ 298,94"
   },
   {
     "id": 18,
@@ -107,8 +109,8 @@
     "checkout": "https://meli.la/2UyXPBf",
     "precoDe": "R$ 149,90",
     "precoPor": "R$ 58,99",
-    "desconto": "60% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Indução e fogão a gás"
@@ -132,8 +134,8 @@
     "checkout": "https://meli.la/1R1E3XG",
     "precoDe": "R$ 59,99",
     "precoPor": "R$ 31,97",
-    "desconto": "46% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Recarregável USB",
@@ -181,8 +183,8 @@
     "checkout": "https://meli.la/1tpfYiz",
     "precoDe": "R$ 59,90",
     "precoPor": "R$ 39,94",
-    "desconto": "33% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "16 funções",
@@ -205,8 +207,8 @@
     "checkout": "https://meli.la/2Aiyeaq",
     "precoDe": "R$ 78,90",
     "precoPor": "R$ 33,89",
-    "desconto": "57% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Matelada impermeável com elástico"
@@ -286,8 +288,8 @@
     "checkout": "https://meli.la/1hSuKDS",
     "precoDe": "R$ 99,90",
     "precoPor": "R$ 59,90",
-    "desconto": "40% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Microfibra antialérgica"
@@ -312,8 +314,8 @@
     "checkout": "https://meli.la/22vRh2v",
     "precoDe": "R$ 249,90",
     "precoPor": "R$ 59,90",
-    "desconto": "76% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Luz branca",
@@ -336,8 +338,8 @@
     "checkout": "https://meli.la/2AEaXZe",
     "precoDe": "R$ 159,90",
     "precoPor": "R$ 66,90",
-    "desconto": "58% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Vara telescópica 1,7 m fibra de vidro",
@@ -360,8 +362,8 @@
     "checkout": "https://meli.la/18UDKuZ",
     "precoDe": "R$ 64,00",
     "precoPor": "R$ 27,99",
-    "desconto": "56% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Soquetes 4–14 mm",
@@ -381,7 +383,7 @@
     "checkout": "https://meli.la/1T1YQco",
     "precoDe": "R$ 129,75",
     "precoPor": "R$ 98,00",
-    "desconto": "24% OFF",
+    "desconto": "Desconto expirou",
     "frete": "Frete grátis",
     "variacoes": {
       "Características": [
@@ -402,8 +404,8 @@
     "checkout": "https://meli.la/2ofHwT6",
     "precoDe": "R$ 199,98",
     "precoPor": "R$ 75,99",
-    "desconto": "62% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Até 150 psi",
@@ -429,8 +431,8 @@
     "checkout": "https://meli.la/11whNHh",
     "precoDe": "R$ 49,90",
     "precoPor": "R$ 22,90",
-    "desconto": "54% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Ventosa painel/para-brisa",
@@ -452,8 +454,8 @@
     "checkout": "https://meli.la/1cucrvz",
     "precoDe": "R$ 249,90",
     "precoPor": "R$ 124,90",
-    "desconto": "50% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "20.000 mAh",
@@ -478,8 +480,8 @@
     "checkout": "https://meli.la/34iXQnz",
     "precoDe": "R$ 46,00",
     "precoPor": "R$ 39,98",
-    "desconto": "13% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "USB + USB-C",
@@ -502,8 +504,8 @@
     "checkout": "https://meli.la/1gwztEx",
     "precoDe": "R$ 181,64",
     "precoPor": "R$ 78,99",
-    "desconto": "56% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Pack com 2 potes, 400 g no total",
@@ -523,7 +525,7 @@
     "checkout": "https://meli.la/1Cx1GvK",
     "precoDe": "R$ 222,90",
     "precoPor": "R$ 108,23",
-    "desconto": "51% OFF",
+    "desconto": "Desconto expirou",
     "frete": "Frete grátis",
     "variacoes": {
       "Características": [
@@ -547,8 +549,8 @@
     "checkout": "https://meli.la/2UhXH5w",
     "precoDe": "R$ 121,53",
     "precoPor": "R$ 75,90",
-    "desconto": "37% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Kit com 2 protetores faciais FPS 60",
@@ -568,8 +570,8 @@
     "checkout": "https://meli.la/2Q7Mgzd",
     "precoDe": "R$ 159,90",
     "precoPor": "R$ 105,00",
-    "desconto": "34% OFF",
-    "frete": "Frete grátis acima de R$ 19",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis",
     "variacoes": {
       "Características": [
         "Sérum preenchedor 30 ml",
