@@ -1,40 +1,16 @@
 {
-  "executadoEm": "2026-12-16T20:57:08.071Z",
+  "executadoEm": "2026-12-17T17:50:35.094Z",
   "totalProdutos": 24,
   "relatorio": [
     {
-      "id": 15,
-      "nome": "Joelheira Articulada Suporte Lateral Neoprene Treino Lesões",
+      "id": 33,
+      "nome": "Escova Secadora Keratin, Mondial, 1300W - ES-11-BI Bivolt",
       "status": "atualizado",
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 105,20",
-          "para": "R$ 99,99"
-        }
-      ]
-    },
-    {
-      "id": 23,
-      "nome": "Kit Ferramenta Estojo Soquetes Chave Catraca Manual 46 Peças",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 27,99",
-          "para": "R$ 38,95"
-        }
-      ]
-    },
-    {
-      "id": 31,
-      "nome": "Máscaras De Tratamento Nutrição + Hidratação Stages - Braé",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 78,99",
-          "para": "R$ 75,44"
+          "de": "R$ 108,23",
+          "para": "R$ 120,25"
         }
       ]
     }
