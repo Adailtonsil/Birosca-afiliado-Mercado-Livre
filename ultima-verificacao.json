@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-12-18T17:34:47.863Z",
+  "executadoEm": "2026-12-19T16:49:45.789Z",
   "totalProdutos": 24,
   "relatorio": [
     {
@@ -9,20 +9,32 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 99,99",
-          "para": "R$ 94,00"
+          "de": "R$ 94,00",
+          "para": "R$ 99,99"
         }
       ]
     },
     {
-      "id": 3,
-      "nome": "Sacos A Vácuo Kit 10 Unidades Com Bomba Reutilizável",
+      "id": 14,
+      "nome": "Kit Saúde Combo 3 Em 1 Aparelho Pressão Oxímetro Termômetro",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoDe",
+          "de": "R$ 298,94",
+          "para": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Jogo De Cama Casal Padrão 3 Peças Fronha Ponto Palito C/ Elástico 400 Fios Toque Acetinado",
       "status": "atualizado",
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 59,99",
-          "para": "R$ 47,59"
+          "de": "R$ 44,98",
+          "para": "R$ 34,98"
         }
       ]
     },
@@ -33,8 +45,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 120,25",
-          "para": "R$ 108,23"
+          "de": "R$ 108,23",
+          "para": "R$ 120,25"
         }
       ]
     }
