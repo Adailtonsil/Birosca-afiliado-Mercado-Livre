@@ -1,19 +1,7 @@
 {
-  "executadoEm": "2026-12-19T16:49:45.789Z",
+  "executadoEm": "2026-12-20T17:05:27.810Z",
   "totalProdutos": 24,
   "relatorio": [
-    {
-      "id": 15,
-      "nome": "Joelheira Articulada Suporte Lateral Neoprene Treino Lesões",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 94,00",
-          "para": "R$ 99,99"
-        }
-      ]
-    },
     {
       "id": 14,
       "nome": "Kit Saúde Combo 3 Em 1 Aparelho Pressão Oxímetro Termômetro",
@@ -21,20 +9,8 @@
       "mudancas": [
         {
           "campo": "precoDe",
-          "de": "R$ 298,94",
-          "para": null
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "nome": "Jogo De Cama Casal Padrão 3 Peças Fronha Ponto Palito C/ Elástico 400 Fios Toque Acetinado",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 44,98",
-          "para": "R$ 34,98"
+          "de": null,
+          "para": "R$ 298,94"
         }
       ]
     },
@@ -45,8 +21,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 108,23",
-          "para": "R$ 120,25"
+          "de": "R$ 120,25",
+          "para": "R$ 128,94"
         }
       ]
     }
