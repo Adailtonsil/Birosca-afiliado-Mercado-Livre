@@ -1,28 +1,45 @@
 {
-  "executadoEm": "2026-12-21T20:58:12.268Z",
+  "executadoEm": "2026-12-22T19:00:47.770Z",
   "totalProdutos": 24,
   "relatorio": [
     {
-      "id": 3,
-      "nome": "Sacos A Vácuo Kit 10 Unidades Com Bomba Reutilizável",
+      "id": 5,
+      "nome": "Jogo De Cama Casal Padrão 3 Peças Fronha Ponto Palito C/ Elástico 400 Fios Toque Acetinado",
       "status": "atualizado",
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 47,59",
-          "para": "R$ 56,99"
+          "de": "R$ 34,98",
+          "para": "R$ 28,99"
         }
       ]
     },
     {
-      "id": 33,
-      "nome": "Escova Secadora Keratin, Mondial, 1300W - ES-11-BI Bivolt",
+      "id": 32,
+      "nome": "Kit Protetor Solar Facial L'Oréal Paris Expertise Antirrugas FPS 60, 40g",
       "status": "atualizado",
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 128,94",
-          "para": "R$ 120,26"
+          "de": "R$ 75,90",
+          "para": "R$ 90,65"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "nome": "L'Oréal Paris Revitalift Hialurônico Kit Skincare Anti-Idade, com Sérum Preenchedor 30ml + Creme Facial Noturno, Ácido Hialurônico para Hidratação e Redução de Rugas 49g",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoPor",
+          "de": "R$ 105,00",
+          "para": "R$ 138,04"
+        },
+        {
+          "campo": "precoDe",
+          "de": "R$ 159,90",
+          "para": "R$ 184,05"
         }
       ]
     }
