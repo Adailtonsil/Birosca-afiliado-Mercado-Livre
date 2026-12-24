@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-12-23T18:53:07.229Z",
+  "executadoEm": "2026-12-24T18:32:54.630Z",
   "totalProdutos": 24,
   "relatorio": [
     {
@@ -9,8 +9,56 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 29,68",
-          "para": "R$ 26,99"
+          "de": "R$ 26,99",
+          "para": "R$ 27,00"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "nome": "Mini Aspirador De Pó Portátil Recarregável Soprador Usb Automotivo 3em1 Sem Fio Premium Vácuo Limpeza Carro Multifuncional Casa Dr Hank",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoPor",
+          "de": "R$ 31,97",
+          "para": "R$ 32,99"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "nome": "Cortador Fatiador Ralador De Legumes 16 Em 1 Multifuncional",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoPor",
+          "de": "R$ 39,94",
+          "para": "R$ 39,95"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Jogo De Cama Casal Padrão 3 Peças Fronha Ponto Palito C/ Elástico 400 Fios Toque Acetinado",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoPor",
+          "de": "R$ 28,99",
+          "para": "R$ 34,98"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "nome": "Kit Carregador Veicular Turbo de 87,5W com Cabo USB-C para Carro e Caminhão",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoPor",
+          "de": "R$ 39,98",
+          "para": "R$ 39,99"
         }
       ]
     },
@@ -21,8 +69,25 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 120,26",
-          "para": "R$ 123,58"
+          "de": "R$ 123,58",
+          "para": "R$ 111,22"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "nome": "Kit Protetor Solar Facial L'Oréal Paris Expertise Antirrugas FPS 60, 40g",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoPor",
+          "de": "R$ 90,65",
+          "para": "R$ 121,53"
+        },
+        {
+          "campo": "precoDe",
+          "de": "R$ 121,53",
+          "para": null
         }
       ]
     },
@@ -33,13 +98,13 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 138,04",
-          "para": "R$ 143,29"
+          "de": "R$ 143,29",
+          "para": "R$ 129,64"
         },
         {
           "campo": "precoDe",
-          "de": "R$ 184,05",
-          "para": "R$ 191,05"
+          "de": "R$ 191,05",
+          "para": "R$ 172,86"
         }
       ]
     }
