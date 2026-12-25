@@ -47,8 +47,17 @@ body {
 }
 
 .hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
   padding: 10px 0 8px;
   border-bottom: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+.menu-toggle,
+.menu-close {
+  display: none;
 }
 
 .hero-title {
@@ -614,5 +623,127 @@ body {
 
   .footer {
     padding: 18px 14px 24px;
+  }
+}
+
+/* ---------- Menu hambúrguer (celular) ---------- */
+@media (max-width: 760px) {
+  .hero {
+    padding-inline: 14px;
+  }
+
+  .hero-top {
+    padding: 10px 0 8px;
+  }
+
+  .hero-title {
+    font-size: 1.08rem;
+    line-height: 1.15;
+  }
+
+  .hero-aviso {
+    font-size: 0.78rem !important;
+    line-height: 1.35 !important;
+    padding: 7px 10px !important;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 46px;
+    height: 46px;
+    border: 2px solid rgba(31, 18, 0, 0.85);
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.28);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 22px;
+    height: 3px;
+    border-radius: 999px;
+    background: #1f1200;
+  }
+
+  .menu-toggle:active {
+    transform: scale(0.96);
+  }
+
+  /* Tela cheia semitransparente, deslizando da esquerda. */
+  .hero .hero-nav {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 8px;
+    padding: 76px 26px 34px;
+    background: rgba(24, 16, 2, 0.78);
+    -webkit-backdrop-filter: blur(7px);
+    backdrop-filter: blur(7px);
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.34s ease, visibility 0s linear 0.34s;
+  }
+
+  .hero .hero-nav.is-open {
+    transform: translateX(0);
+    visibility: visible;
+    transition: transform 0.34s ease;
+  }
+
+  .hero .hero-nav a {
+    display: block;
+    padding: 14px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    font-size: 1.08rem;
+    font-weight: 750;
+    line-height: 1.25;
+    text-align: left;
+  }
+
+  .hero .hero-nav a.active {
+    background: #fff200;
+    color: #1f1200;
+    box-shadow: none;
+  }
+
+  .menu-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  body.menu-open {
+    overflow: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero .hero-nav {
+    transition: none;
   }
 }

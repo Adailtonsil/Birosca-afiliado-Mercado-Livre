@@ -29,9 +29,13 @@
   <header class="hero">
     <div class="hero-top">
       <h1 class="hero-title">Página de afiliado do Mercado Livre</h1>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu de categorias" aria-expanded="false" aria-controls="menu-categorias">
+        <span></span><span></span><span></span>
+      </button>
     </div>
     <p class="hero-aviso" style="background: #FFF9C4; color: #333; margin: 4px 0 4px 0; padding: 6px 14px; border-radius: 6px; border: 1px solid #F5E26B; font-size: 0.85rem; font-weight: 600; line-height: 1.3; text-align: center">#publi · Página de afiliado: posso ganhar comissão nas compras feitas pelos links, sem custo extra para você. Clique em “Comprar” para ir ao Mercado Livre.</p>
-    <nav class="hero-nav">
+    <nav class="hero-nav" id="menu-categorias" aria-label="Categorias">
+      <button class="menu-close" type="button" aria-label="Fechar menu">&times;</button>
       <a href="https://biroscaafiliado.netlify.app/">Melhores Ofertas</a>
     </nav>
   </header>
@@ -126,6 +130,30 @@ Atenção: A cor do produto pode sofrer alteração sem comprometer a qualidade.
   <footer class="footer">
     <p><strong>AVISO:</strong> Este site participa de programas de afiliados. Ao clicar nos links, você será redirecionado para plataformas parceiras, onde a compra é realizada. Podemos receber comissão sem custo adicional para você.</p>
   </footer>
+  <script>
+(function () {
+  var botao = document.querySelector(".menu-toggle");
+  var menu = document.querySelector(".hero-nav");
+  var fechar = document.querySelector(".menu-close");
+  if (!botao || !menu) return;
+  function definirMenu(aberto) {
+    menu.classList.toggle("is-open", aberto);
+    document.body.classList.toggle("menu-open", aberto);
+    botao.setAttribute("aria-expanded", aberto ? "true" : "false");
+    botao.setAttribute("aria-label", aberto ? "Fechar menu de categorias" : "Abrir menu de categorias");
+  }
+  botao.addEventListener("click", function () {
+    definirMenu(!menu.classList.contains("is-open"));
+  });
+  if (fechar) fechar.addEventListener("click", function () { definirMenu(false); });
+  menu.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () { definirMenu(false); });
+  });
+  document.addEventListener("keydown", function (evento) {
+    if (evento.key === "Escape") definirMenu(false);
+  });
+})();
+</script>
 </body>
 
 </html>

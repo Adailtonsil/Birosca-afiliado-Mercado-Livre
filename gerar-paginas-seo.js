@@ -62,6 +62,32 @@ const ESTILO_AVISO_HEADER = [
 
 // Estilos das seções por categoria (só no catálogo; o restante do
 // visual continua no estilo.css compartilhado).
+
+const SCRIPT_MENU_MOBILE = `<script>
+(function () {
+  var botao = document.querySelector(".menu-toggle");
+  var menu = document.querySelector(".hero-nav");
+  var fechar = document.querySelector(".menu-close");
+  if (!botao || !menu) return;
+  function definirMenu(aberto) {
+    menu.classList.toggle("is-open", aberto);
+    document.body.classList.toggle("menu-open", aberto);
+    botao.setAttribute("aria-expanded", aberto ? "true" : "false");
+    botao.setAttribute("aria-label", aberto ? "Fechar menu de categorias" : "Abrir menu de categorias");
+  }
+  botao.addEventListener("click", function () {
+    definirMenu(!menu.classList.contains("is-open"));
+  });
+  if (fechar) fechar.addEventListener("click", function () { definirMenu(false); });
+  menu.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () { definirMenu(false); });
+  });
+  document.addEventListener("keydown", function (evento) {
+    if (evento.key === "Escape") definirMenu(false);
+  });
+})();
+</script>`;
+
 const ESTILO_CATALOGO = `
     .hero-nav { flex-wrap: wrap; }
     .catalog-section { margin-bottom: 34px; }
@@ -250,9 +276,13 @@ function gerarHtmlProduto(produto, slug) {
   <header class="hero">
     <div class="hero-top">
       <h1 class="hero-title">Página de afiliado do Mercado Livre</h1>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu de categorias" aria-expanded="false" aria-controls="menu-categorias">
+        <span></span><span></span><span></span>
+      </button>
     </div>
     <p class="hero-aviso" style="${ESTILO_AVISO_HEADER}">${TEXTO_AVISO_HEADER}</p>
-    <nav class="hero-nav">
+    <nav class="hero-nav" id="menu-categorias" aria-label="Categorias">
+      <button class="menu-close" type="button" aria-label="Fechar menu">&times;</button>
       <a href="${URL_BASE}/">Melhores Ofertas</a>
     </nav>
   </header>
@@ -291,6 +321,7 @@ function gerarHtmlProduto(produto, slug) {
   <footer class="footer">
     <p><strong>AVISO:</strong> Este site participa de programas de afiliados. Ao clicar nos links, você será redirecionado para plataformas parceiras, onde a compra é realizada. Podemos receber comissão sem custo adicional para você.</p>
   </footer>
+  ${SCRIPT_MENU_MOBILE}
 </body>
 
 </html>
@@ -412,9 +443,13 @@ function gerarHtmlCatalogo(produtos, slugsPorId) {
   <header class="hero">
     <div class="hero-top">
       <h1 class="hero-title">Página de afiliado do Mercado Livre</h1>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu de categorias" aria-expanded="false" aria-controls="menu-categorias">
+        <span></span><span></span><span></span>
+      </button>
     </div>
     <p class="hero-aviso" style="${ESTILO_AVISO_HEADER}">${TEXTO_AVISO_HEADER}</p>
-    <nav class="hero-nav">
+    <nav class="hero-nav" id="menu-categorias" aria-label="Categorias">
+      <button class="menu-close" type="button" aria-label="Fechar menu">&times;</button>
       ${linksNav}
     </nav>
   </header>
@@ -436,6 +471,7 @@ ${secoesCategorias}
     <p><strong>ISENÇÃO DE RESPONSABILIDADE:</strong> Não nos responsabilizamos por preços, prazos de entrega ou condições dos produtos, que são definidos pela plataforma de destino.</p>
     <p><strong>PRIVACIDADE:</strong> Este site não coleta dados pessoais diretamente. Eventuais dados podem ser coletados automaticamente por serviços de hospedagem ou navegação padrão.</p>
   </footer>
+  ${SCRIPT_MENU_MOBILE}
 </body>
 
 </html>
