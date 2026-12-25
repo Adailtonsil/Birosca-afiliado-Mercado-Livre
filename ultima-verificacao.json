@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-12-24T18:32:54.630Z",
+  "executadoEm": "2026-12-25T18:34:33.387Z",
   "totalProdutos": 24,
   "relatorio": [
     {
@@ -9,56 +9,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 26,99",
-          "para": "R$ 27,00"
-        }
-      ]
-    },
-    {
-      "id": 19,
-      "nome": "Mini Aspirador De Pó Portátil Recarregável Soprador Usb Automotivo 3em1 Sem Fio Premium Vácuo Limpeza Carro Multifuncional Casa Dr Hank",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 31,97",
-          "para": "R$ 32,99"
-        }
-      ]
-    },
-    {
-      "id": 17,
-      "nome": "Cortador Fatiador Ralador De Legumes 16 Em 1 Multifuncional",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 39,94",
-          "para": "R$ 39,95"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "nome": "Jogo De Cama Casal Padrão 3 Peças Fronha Ponto Palito C/ Elástico 400 Fios Toque Acetinado",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 28,99",
-          "para": "R$ 34,98"
-        }
-      ]
-    },
-    {
-      "id": 29,
-      "nome": "Kit Carregador Veicular Turbo de 87,5W com Cabo USB-C para Carro e Caminhão",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 39,98",
-          "para": "R$ 39,99"
+          "de": "R$ 27,00",
+          "para": "R$ 26,99"
         }
       ]
     },
@@ -69,42 +21,8 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 123,58",
-          "para": "R$ 111,22"
-        }
-      ]
-    },
-    {
-      "id": 32,
-      "nome": "Kit Protetor Solar Facial L'Oréal Paris Expertise Antirrugas FPS 60, 40g",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 90,65",
-          "para": "R$ 121,53"
-        },
-        {
-          "campo": "precoDe",
-          "de": "R$ 121,53",
-          "para": null
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "nome": "L'Oréal Paris Revitalift Hialurônico Kit Skincare Anti-Idade, com Sérum Preenchedor 30ml + Creme Facial Noturno, Ácido Hialurônico para Hidratação e Redução de Rugas 49g",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 143,29",
-          "para": "R$ 129,64"
-        },
-        {
-          "campo": "precoDe",
-          "de": "R$ 191,05",
-          "para": "R$ 172,86"
+          "de": "R$ 111,22",
+          "para": "R$ 123,58"
         }
       ]
     }
