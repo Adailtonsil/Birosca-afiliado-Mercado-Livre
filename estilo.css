@@ -630,6 +630,7 @@ body {
 @media (max-width: 760px) {
   .hero {
     padding-inline: 14px;
+    padding-bottom: 12px;
   }
 
   .hero-top {
@@ -637,7 +638,7 @@ body {
   }
 
   .hero-title {
-    font-size: 1.08rem;
+    font-size: 1.22rem;
     line-height: 1.15;
   }
 
@@ -645,6 +646,7 @@ body {
     font-size: 0.78rem !important;
     line-height: 1.35 !important;
     padding: 7px 10px !important;
+    margin-bottom: 0 !important;
   }
 
   .menu-toggle {
@@ -656,17 +658,16 @@ body {
     gap: 5px;
     width: 46px;
     height: 46px;
-    border: 2px solid rgba(31, 18, 0, 0.85);
-    border-radius: 13px;
-    background: rgba(255, 255, 255, 0.28);
+    border: 0;
+    background: transparent;
     cursor: pointer;
     -webkit-tap-highlight-color: transparent;
   }
 
   .menu-toggle span {
     display: block;
-    width: 22px;
-    height: 3px;
+    width: 27px;
+    height: 3.5px;
     border-radius: 999px;
     background: #1f1200;
   }
@@ -675,7 +676,7 @@ body {
     transform: scale(0.96);
   }
 
-  /* Tela cheia semitransparente, deslizando da esquerda. */
+  /* Tela cheia semitransparente, deslizando da direita (lado do botão). */
   .hero .hero-nav {
     position: fixed;
     inset: 0;
@@ -690,7 +691,7 @@ body {
     background: rgba(24, 16, 2, 0.78);
     -webkit-backdrop-filter: blur(7px);
     backdrop-filter: blur(7px);
-    transform: translateX(-100%);
+    transform: translateX(100%);
     visibility: hidden;
     transition: transform 0.34s ease, visibility 0s linear 0.34s;
   }
