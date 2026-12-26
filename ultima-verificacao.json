@@ -1,28 +1,16 @@
 {
-  "executadoEm": "2026-12-25T18:34:33.387Z",
+  "executadoEm": "2026-12-26T17:33:03.370Z",
   "totalProdutos": 24,
   "relatorio": [
     {
-      "id": 16,
-      "nome": "Termômetro Infravermelho Sem Contato Digital Medição Rápida Alta Precisão Display Lcd Memória Alarme Sensor Ordertech",
+      "id": 3,
+      "nome": "Sacos A Vácuo Kit 10 Unidades Com Bomba Reutilizável",
       "status": "atualizado",
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 27,00",
-          "para": "R$ 26,99"
-        }
-      ]
-    },
-    {
-      "id": 33,
-      "nome": "Escova Secadora Keratin, Mondial, 1300W - ES-11-BI Bivolt",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 111,22",
-          "para": "R$ 123,58"
+          "de": "R$ 56,99",
+          "para": "R$ 58,99"
         }
       ]
     }
