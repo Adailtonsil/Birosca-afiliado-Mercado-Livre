@@ -1,16 +1,16 @@
 {
-  "executadoEm": "2026-12-26T17:33:03.370Z",
+  "executadoEm": "2026-12-27T17:56:36.716Z",
   "totalProdutos": 24,
   "relatorio": [
     {
-      "id": 3,
-      "nome": "Sacos A Vácuo Kit 10 Unidades Com Bomba Reutilizável",
+      "id": 14,
+      "nome": "Kit Saúde Combo 3 Em 1 Aparelho Pressão Oxímetro Termômetro",
       "status": "atualizado",
       "mudancas": [
         {
-          "campo": "precoPor",
-          "de": "R$ 56,99",
-          "para": "R$ 58,99"
+          "campo": "precoDe",
+          "de": "R$ 298,94",
+          "para": "R$ 119,00"
         }
       ]
     }
