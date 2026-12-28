@@ -1,5 +1,5 @@
 {
-  "executadoEm": "2026-12-27T17:56:36.716Z",
+  "executadoEm": "2026-12-28T22:13:39.290Z",
   "totalProdutos": 24,
   "relatorio": [
     {
@@ -9,8 +9,44 @@
       "mudancas": [
         {
           "campo": "precoDe",
-          "de": "R$ 298,94",
-          "para": "R$ 119,00"
+          "de": "R$ 119,00",
+          "para": "R$ 298,94"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Sacos A Vácuo Kit 10 Unidades Com Bomba Reutilizável",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoPor",
+          "de": "R$ 58,99",
+          "para": "R$ 47,00"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "nome": "Máscaras De Tratamento Nutrição + Hidratação Stages - Braé",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoPor",
+          "de": "R$ 75,44",
+          "para": "R$ 78,99"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "nome": "Escova Secadora Keratin, Mondial, 1300W - ES-11-BI Bivolt",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoPor",
+          "de": "R$ 123,58",
+          "para": "R$ 132,76"
         }
       ]
     }
