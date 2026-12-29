@@ -1,40 +1,16 @@
 {
-  "executadoEm": "2026-12-28T22:13:39.290Z",
+  "executadoEm": "2026-12-29T19:48:28.908Z",
   "totalProdutos": 24,
   "relatorio": [
-    {
-      "id": 14,
-      "nome": "Kit Saúde Combo 3 Em 1 Aparelho Pressão Oxímetro Termômetro",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoDe",
-          "de": "R$ 119,00",
-          "para": "R$ 298,94"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "nome": "Sacos A Vácuo Kit 10 Unidades Com Bomba Reutilizável",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 58,99",
-          "para": "R$ 47,00"
-        }
-      ]
-    },
     {
       "id": 31,
       "nome": "Máscaras De Tratamento Nutrição + Hidratação Stages - Braé",
       "status": "atualizado",
       "mudancas": [
         {
-          "campo": "precoPor",
-          "de": "R$ 75,44",
-          "para": "R$ 78,99"
+          "campo": "precoDe",
+          "de": "R$ 181,64",
+          "para": "R$ 143,45"
         }
       ]
     },
@@ -45,8 +21,20 @@
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 123,58",
-          "para": "R$ 132,76"
+          "de": "R$ 132,76",
+          "para": "R$ 132,77"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "nome": "Kit Protetor Solar Facial L'Oréal Paris Expertise Antirrugas FPS 60, 40g",
+      "status": "atualizado",
+      "mudancas": [
+        {
+          "campo": "precoDe",
+          "de": null,
+          "para": "R$ 159,90"
         }
       ]
     }
