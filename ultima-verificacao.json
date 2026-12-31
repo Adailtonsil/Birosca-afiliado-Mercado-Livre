@@ -1,52 +1,45 @@
 {
-  "executadoEm": "2026-12-30T23:25:09.533Z",
+  "executadoEm": "2026-12-31T19:42:39.293Z",
   "totalProdutos": 24,
   "relatorio": [
     {
-      "id": 13,
-      "nome": "Massageador Pistola Elétrica Profissional Muscular Portátil Aparelho Fisioterapia Corporal, 6 Velocidades 4 Cabeças De Massagem - Micgeek",
+      "id": 16,
+      "nome": "Termômetro Infravermelho Sem Contato Digital Medição Rápida Alta Precisão Display Lcd Memória Alarme Sensor Ordertech",
       "status": "atualizado",
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 36,83",
-          "para": "R$ 39,80"
+          "de": "R$ 26,99",
+          "para": "R$ 29,99"
         }
       ]
     },
     {
-      "id": 14,
-      "nome": "Kit Saúde Combo 3 Em 1 Aparelho Pressão Oxímetro Termômetro",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoDe",
-          "de": "R$ 298,94",
-          "para": "R$ 119,00"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "nome": "Jogo De Cama Casal Padrão 3 Peças Fronha Ponto Palito C/ Elástico 400 Fios Toque Acetinado",
+      "id": 31,
+      "nome": "Máscaras De Tratamento Nutrição + Hidratação Stages - Braé",
       "status": "atualizado",
       "mudancas": [
         {
           "campo": "precoPor",
-          "de": "R$ 34,98",
-          "para": "R$ 44,98"
+          "de": "R$ 78,99",
+          "para": "R$ 89,90"
+        },
+        {
+          "campo": "precoDe",
+          "de": "R$ 143,45",
+          "para": "R$ 181,64"
         }
       ]
     },
     {
-      "id": 32,
-      "nome": "Kit Protetor Solar Facial L'Oréal Paris Expertise Antirrugas FPS 60, 40g",
+      "id": 33,
+      "nome": "Escova Secadora Keratin, Mondial, 1300W - ES-11-BI Bivolt",
       "status": "atualizado",
       "mudancas": [
         {
-          "campo": "precoDe",
-          "de": "R$ 159,90",
-          "para": null
+          "campo": "precoPor",
+          "de": "R$ 132,77",
+          "para": "R$ 132,76"
         }
       ]
     }
