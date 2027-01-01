@@ -14,13 +14,14 @@
     "@keyframes bp-pulsa{0%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 0 rgba(255,214,0,.75)}70%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 18px rgba(255,214,0,0)}100%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 0 rgba(255,214,0,0)}}",
     "@keyframes bp-balanca{0%,86%,100%{rotate:0deg}89%{rotate:-2.5deg}92%{rotate:2.5deg}95%{rotate:-1.5deg}98%{rotate:1deg}}",
     "@media(prefers-reduced-motion:reduce){#bp-botao{animation:none}}",
-    "#bp-fundo{position:fixed;inset:0;z-index:9997;background:rgba(0,0,0,.55);display:none}",
-    "#bp-fundo.aberta{display:block}",
-    "#bp-caixa{position:fixed;right:16px;bottom:76px;z-index:9999;width:min(360px,calc(100vw - 24px));max-height:min(560px,calc(100dvh - 96px));display:none;flex-direction:column;background:#fff;color:#1a1a1a;border:1px solid #ddd;border-radius:16px;box-shadow:0 10px 34px rgba(0,0,0,.3);font:400 15px/1.45 Arial,sans-serif;overflow:hidden}",
-    "#bp-caixa.aberta{display:flex}",
+    "#bp-fundo{position:fixed;inset:0;z-index:9997;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s linear .35s}",
+    "#bp-fundo.aberta{opacity:1;visibility:visible;transition:opacity .35s ease}",
+    "#bp-caixa{position:fixed;left:50%;top:50%;z-index:9999;width:min(400px,calc(100vw - 24px));max-height:min(600px,calc(100dvh - 140px));display:flex;flex-direction:column;background:#fff;color:#1a1a1a;border:1px solid #ddd;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.35);font:400 15px/1.45 Arial,sans-serif;overflow:hidden;opacity:0;visibility:hidden;pointer-events:none;transform:translate(calc(50vw - 16px - 100%),calc(50dvh - 76px - 100%)) scale(.92);transition:transform .42s cubic-bezier(.22,1,.36,1),opacity .3s ease,visibility 0s linear .42s}",
+    "#bp-caixa.aberta{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,-50%) scale(1);transition:transform .42s cubic-bezier(.22,1,.36,1),opacity .3s ease}",
+    "@media(prefers-reduced-motion:reduce){#bp-caixa,#bp-fundo{transition:none}}",
     "#bp-topo{background:#ffe600;padding:12px 14px;font-weight:700;display:flex;justify-content:space-between;align-items:center}",
     "#bp-fechar{background:none;border:0;font-size:20px;cursor:pointer;line-height:1}",
-    "#bp-mensagens{padding:12px;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:8px}",
+    "#bp-mensagens{flex:1 1 auto;min-height:0;padding:12px;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:8px}",
     ".bp-msg{padding:9px 12px;border-radius:14px;max-width:88%}",
     ".bp-delas{background:#f1f1f1;align-self:flex-start;border-bottom-left-radius:4px}",
     ".bp-minha{background:#d9f2c2;align-self:flex-end;border-bottom-right-radius:4px}",
@@ -34,7 +35,7 @@
     "#bp-push.ativo{background:#d9f2c2;border-color:#1f8f4e;animation:none}",
     "#bp-enviar:disabled{opacity:.5}",
     ".bp-aviso{font-size:12px;color:#555;margin:0}",
-    "@media(max-width:560px){#bp-caixa{right:8px;left:8px;width:auto;bottom:70px;max-height:calc(100dvh - 86px)}#bp-botao{right:8px;left:8px;bottom:10px;text-align:center}}"
+    "@media(max-width:560px){#bp-caixa{left:8px;right:8px;top:auto;bottom:70px;width:auto;max-height:calc(100dvh - 86px);transform:translateY(28px) scale(.98)}#bp-caixa.aberta{transform:translateY(0) scale(1)}#bp-botao{right:8px;left:8px;bottom:10px;text-align:center}}"
   ].join("\n");
   var estilo = document.createElement("style");
   estilo.textContent = css;
@@ -65,6 +66,7 @@
   botao.textContent = "💬 Fala o produto e eu procuro o menor preço";
   var caixa = document.createElement("div");
   caixa.id = "bp-caixa";
+  caixa.setAttribute("aria-hidden", "true");
   caixa.innerHTML =
     '<div id="bp-topo"><span>Procurar produto pra você</span>' +
     '<button id="bp-fechar" type="button" aria-label="Fechar">×</button></div>' +
@@ -232,8 +234,10 @@
 
   var iniciou = false;
   function abrirCaixa() {
+    if (timerFechar) { clearTimeout(timerFechar); timerFechar = null; }
     botao.classList.add("bp-visto"); // ja percebeu: para a animacao chamativa
     caixa.classList.add("aberta");
+    caixa.setAttribute("aria-hidden", "false");
     fundo.classList.add("aberta"); // preto semitransparente atras, destaca o chat
     // Pausa a pagina atras: mexer no chat nao rola o conteudo embaixo.
     document.documentElement.style.overflow = "hidden";
@@ -251,11 +255,19 @@
       }
     }
   }
+  var timerFechar = null;
   function fecharCaixa() {
-    caixa.classList.remove("aberta");
+    caixa.classList.remove("aberta"); // desliza de volta pro cantinho
+    caixa.setAttribute("aria-hidden", "true");
+    if (caixa.contains(document.activeElement)) document.activeElement.blur();
     fundo.classList.remove("aberta");
-    document.documentElement.style.overflow = "";
-    document.body.style.overflow = "";
+    if (timerFechar) clearTimeout(timerFechar);
+    timerFechar = setTimeout(function () {
+      if (!caixa.classList.contains("aberta")) {
+        document.documentElement.style.overflow = "";
+        document.body.style.overflow = "";
+      }
+    }, 430);
   }
   botao.addEventListener("click", function () {
     if (caixa.classList.contains("aberta")) fecharCaixa();
