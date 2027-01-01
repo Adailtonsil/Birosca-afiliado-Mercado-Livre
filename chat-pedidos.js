@@ -4,6 +4,8 @@
 (function () {
   "use strict";
   var CHAVE = "birosca-pedido-chat";
+  // Chave publica VAPID (a privada fica fora do repo, com a Muse).
+  var VAPID_PUBLICA = "BDFdwB56Aog7daY0ONbXODrOVjZ5XKGSPc7TM1NuabKm36ZxMq505qxWMFBJEIMpVv5_f7q9ZsYArvSnAnknqnQ";
   var css = [
     "#bp-botao{position:fixed;right:16px;bottom:16px;z-index:9998;background:#ffe600;color:#1a1a1a;border:2px solid #1a1a1a;border-radius:999px;padding:12px 18px;font:700 15px/1.2 Arial,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}",
     "#bp-caixa{position:fixed;right:16px;bottom:76px;z-index:9999;width:min(360px,calc(100vw - 24px));max-height:min(560px,calc(100dvh - 96px));display:none;flex-direction:column;background:#fff;color:#1a1a1a;border:1px solid #ddd;border-radius:16px;box-shadow:0 10px 34px rgba(0,0,0,.3);font:400 15px/1.45 Arial,sans-serif;overflow:hidden}",
@@ -40,7 +42,7 @@
     '<input id="bp-produto" maxlength="120" autocomplete="off" ' +
     'placeholder="Qual produto você quer? Ex.: joelheira articulada">' +
     '<input id="bp-contato" maxlength="80" autocomplete="off" ' +
-    'placeholder="Seu WhatsApp ou e-mail (opcional, pra avisar da resposta)">' +
+    'placeholder="Seu e-mail (opcional, pra avisar da resposta)">' +
     '<button id="bp-enviar" type="submit">Pedir pra procurar</button>' +
     '<p class="bp-aviso">#publi · Página de afiliado: posso ganhar comissão ' +
     "nas compras pelos links, sem custo extra pra você. O contato é opcional e " +
@@ -139,14 +141,60 @@
     return false;
   }
 
+  function chaveVapid() {
+    var pad = "=".repeat((4 - (VAPID_PUBLICA.length % 4)) % 4);
+    var base64 = (VAPID_PUBLICA + pad).replace(/-/g, "+").replace(/_/g, "/");
+    var bruto = atob(base64);
+    var saida = new Uint8Array(bruto.length);
+    for (var i = 0; i < bruto.length; i++) saida[i] = bruto.charCodeAt(i);
+    return saida;
+  }
+  // Pede permissao de notificacao so no momento do pedido (nunca popup frio
+  // ao abrir a pagina), explicando que e para avisar quando a oferta estiver
+  // pronta. Se negar ou nao suportar, o pedido segue sem push.
+  function prepararPush() {
+    if (!("serviceWorker" in navigator) || !("PushManager" in window) ||
+        !("Notification" in window)) return Promise.resolve(null);
+    var limite = new Promise(function (res) {
+      setTimeout(function () { res(null); }, 9000);
+    });
+    var fluxo = navigator.serviceWorker.register("/chat-sw.js")
+      .then(function (reg) {
+        if (Notification.permission === "denied") return null;
+        var pedir = Notification.permission === "granted"
+          ? Promise.resolve("granted")
+          : Notification.requestPermission();
+        return pedir.then(function (permissao) {
+          if (permissao !== "granted") return null;
+          return reg.pushManager.getSubscription().then(function (existente) {
+            return existente || reg.pushManager.subscribe({
+              userVisibleOnly: true,
+              applicationServerKey: chaveVapid()
+            });
+          });
+        });
+      })
+      .then(function (assinatura) {
+        return assinatura ? assinatura.toJSON() : null;
+      })
+      .catch(function () { return null; });
+    return Promise.race([fluxo, limite]);
+  }
+
   var iniciou = false;
-  botao.addEventListener("click", function () {
-    caixa.classList.toggle("aberta");
-    if (caixa.classList.contains("aberta") && !iniciou) {
+  function abrirCaixa() {
+    caixa.classList.add("aberta");
+    if (!iniciou) {
       iniciou = true;
       if (!restaurar()) saudacao();
     }
+  }
+  botao.addEventListener("click", function () {
+    if (caixa.classList.contains("aberta")) caixa.classList.remove("aberta");
+    else abrirCaixa();
   });
+  // Clique na notificacao push abre a pagina com ?chat=1: caixa ja aberta.
+  if (/[?&]chat=1/.test(location.search)) abrirCaixa();
   caixa.querySelector("#bp-fechar").addEventListener("click", function () {
     caixa.classList.remove("aberta");
   });
@@ -156,10 +204,17 @@
     var produto = campoProduto.value.trim();
     if (produto.length < 3) { campoProduto.focus(); return; }
     botaoEnviar.disabled = true;
-    fetch("/.netlify/functions/pedido", {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ produto: produto, contato: campoContato.value.trim() })
+    if ("Notification" in window && Notification.permission === "default")
+      msg("Se o navegador perguntar, permita a notificação: é só pra te " +
+        "avisar na tela quando a oferta estiver pronta.");
+    prepararPush().then(function (push) {
+      return fetch("/.netlify/functions/pedido", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          produto: produto, contato: campoContato.value.trim(), push: push
+        })
+      });
     })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (res) {

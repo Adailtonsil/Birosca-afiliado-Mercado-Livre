@@ -33,6 +33,58 @@ function autenticado(req, corpoTexto) {
   }
 }
 
+// Aviso por e-mail para quem deixou e-mail no chat. So envia se o provedor
+// transacional estiver configurado nas variaveis de ambiente do Netlify
+// (RESEND_API_KEY e AVISO_EMAIL_FROM); nenhuma credencial vai no repo.
+// Sem configuracao, marca "pendente-configuracao" e nao finge envio.
+async function avisarPorEmail(pedido) {
+  const contato = String(pedido.contato || "");
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contato)) return null;
+  if (pedido.avisoEmail && pedido.avisoEmail.status === "enviado")
+    return pedido.avisoEmail; // nunca duplicar
+  const chave = process.env.RESEND_API_KEY;
+  const remetente = process.env.AVISO_EMAIL_FROM;
+  if (!chave || !remetente)
+    return { status: "pendente-configuracao", em: new Date().toISOString() };
+  const r = pedido.resposta || {};
+  const preco = r.preco != null
+    ? "R$ " + Number(r.preco).toFixed(2).replace(".", ",") : "";
+  const desconto = r.precoAntes && r.descontoPct
+    ? ` (antes R$ ${Number(r.precoAntes).toFixed(2).replace(".", ",")}, ${r.descontoPct}% mais barato)`
+    : "";
+  const texto = [
+    "Oi! Achei a oferta que você pediu na página Birosca Afiliado.",
+    "",
+    r.produto || pedido.produto,
+    preco ? `Preço: ${preco}${desconto}` : "",
+    r.frete || "",
+    r.link ? `Ver no Mercado Livre: ${r.link}` : "",
+    "",
+    "Preço conferido agora há pouco, pode mudar.",
+    "#publi · Página de afiliado: posso ganhar comissão nas compras pelos links, sem custo extra pra você.",
+    "Você deixou este e-mail só para receber este aviso; ele não será usado para outra coisa.",
+  ].filter(Boolean).join("\n");
+  try {
+    const resp = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        authorization: "Bearer " + chave,
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({
+        from: remetente,
+        to: [contato],
+        subject: "Achei a oferta que você pediu: " + (r.produto || pedido.produto),
+        text: texto,
+      }),
+    });
+    if (!resp.ok) throw new Error("provedor respondeu " + resp.status);
+    return { status: "enviado", em: new Date().toISOString() };
+  } catch (e) {
+    return { status: "falhou", em: new Date().toISOString(), erro: String(e.message || e).slice(0, 120) };
+  }
+}
+
 async function listarPedidos(store) {
   const { blobs } = await store.list();
   const pedidos = [];
@@ -84,14 +136,20 @@ export default async (req) => {
         link: String(corpo.link || "").slice(0, 300),
         conferidoEm: new Date().toISOString(),
       };
+      pedido.avisoEmail = await avisarPorEmail(pedido);
     } else if (corpo.acao === "encerrar") {
       pedido.status = "encerrado";
       pedido.contato = null; // contato apagado apos o atendimento
+      pedido.push = null; // assinatura de notificacao apagada junto
     } else {
       return json({ erro: "acao invalida" }, 400);
     }
     await store.setJSON(pedido.id, pedido);
-    return json({ ok: true, id: pedido.id, status: pedido.status });
+    return json({
+      ok: true, id: pedido.id, status: pedido.status,
+      avisoEmail: pedido.avisoEmail || null,
+      temPush: Boolean(pedido.push),
+    });
   }
 
   return json({ erro: "metodo nao permitido" }, 405);

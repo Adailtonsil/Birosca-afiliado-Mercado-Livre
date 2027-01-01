@@ -43,6 +43,19 @@ export default async (req, context) => {
   if (contato && !/(@|\d{8,})/.test(contato))
     return json({ erro: "contato invalido" }, 400);
 
+  // Assinatura Web Push opcional (notificacao na tela quando a oferta ficar
+  // pronta). Validada por formato; nunca devolvida na rota publica.
+  let push = null;
+  const p = corpo.push;
+  if (
+    p && typeof p.endpoint === "string" && p.endpoint.startsWith("https://") &&
+    p.endpoint.length < 600 && p.keys &&
+    typeof p.keys.p256dh === "string" && p.keys.p256dh.length < 200 &&
+    typeof p.keys.auth === "string" && p.keys.auth.length < 100
+  ) {
+    push = { endpoint: p.endpoint, keys: { p256dh: p.keys.p256dh, auth: p.keys.auth } };
+  }
+
   // Anti-spam: no maximo 3 pedidos por hora por IP.
   const ip = context.ip || req.headers.get("x-nf-client-connection-ip") || "sem-ip";
   const chaveLimite = "limite:" + ip;
@@ -58,6 +71,7 @@ export default async (req, context) => {
     id: randomUUID(),
     produto,
     contato: contato || null, // opcional, so para avisar da resposta
+    push, // assinatura de notificacao opcional, apagada no encerramento
     status: "pendente",
     criadoEm: new Date().toISOString(),
     resposta: null,
