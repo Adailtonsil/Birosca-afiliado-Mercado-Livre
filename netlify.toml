@@ -1,3 +1,4 @@
 [build]
+  command = "node gerar-icones.js"
   publish = "."
   functions = "netlify/functions"
