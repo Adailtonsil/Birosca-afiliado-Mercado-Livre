@@ -75,7 +75,7 @@
       "Livre o menor preço, de preferência com frete grátis, e te mando o link aqui. " +
       "Atendimento das 8h às 22h.");
   }
-  function mensagemAutomatica() {
+  function mensagemAutomatica(temEmail) {
     var hora = new Date().getHours();
     var fora = hora < 8 || hora >= 22;
     msg("Recebido! A busca pode demorar alguns minutos, porque vamos procurar " +
@@ -84,7 +84,11 @@
         ? " Agora estamos fora do horário de atendimento (8h às 22h), então a " +
           "resposta chega na próxima rodada — ela fica guardada aqui nesta caixa."
         : " Pode deixar esta caixa aberta ou voltar depois: a resposta fica " +
-          "guardada aqui por 7 dias."));
+          "guardada aqui por 7 dias.") +
+      (temEmail
+        ? " Quando a oferta estiver pronta, também te aviso por e-mail: se não " +
+          "aparecer na caixa de entrada principal, confere as abas Promoções e Spam."
+        : ""));
   }
   function mostrarResposta(r) {
     var html = "";
@@ -133,7 +137,7 @@
       var salvo = JSON.parse(localStorage.getItem(CHAVE) || "null");
       if (salvo && salvo.id && Date.now() - salvo.quando < 7 * 24 * 3600 * 1000) {
         msg(esc(salvo.produto), true);
-        mensagemAutomatica();
+        mensagemAutomatica(salvo.temEmail);
         acompanhar(salvo.id);
         return true;
       }
@@ -224,10 +228,11 @@
           return;
         }
         msg(esc(produto), true);
-        mensagemAutomatica();
+        var temEmail = campoContato.value.trim().length > 0;
+        mensagemAutomatica(temEmail);
         try {
           localStorage.setItem(CHAVE, JSON.stringify(
-            { id: res.j.id, produto: produto, quando: Date.now() }));
+            { id: res.j.id, produto: produto, quando: Date.now(), temEmail: temEmail }));
         } catch (e) {}
         campoProduto.value = "";
         delete caixa.dataset.respondido;
