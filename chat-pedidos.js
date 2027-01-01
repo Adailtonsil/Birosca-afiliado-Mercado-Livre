@@ -28,6 +28,8 @@
     "#bp-form{border-top:1px solid #eee;padding:10px;display:flex;flex-direction:column;gap:8px}",
     "#bp-form input{padding:11px;border:1px solid #ccc;border-radius:10px;font-size:16px;width:100%;box-sizing:border-box}",
     "#bp-enviar{background:#1a1a1a;color:#ffe600;border:0;border-radius:10px;padding:12px;font-weight:700;font-size:15px;cursor:pointer}",
+    "#bp-push{background:#fff;color:#1a1a1a;border:2px solid #1a1a1a;border-radius:10px;padding:10px;font-weight:700;font-size:14px;cursor:pointer}",
+    "#bp-push.ativo{background:#d9f2c2;border-color:#1f8f4e}",
     "#bp-enviar:disabled{opacity:.5}",
     ".bp-aviso{font-size:12px;color:#555;margin:0}",
     "@media(max-width:560px){#bp-caixa{right:8px;left:8px;width:auto;bottom:70px;max-height:calc(100dvh - 86px)}#bp-botao{right:8px;left:8px;bottom:10px;text-align:center}}"
@@ -70,6 +72,7 @@
     'placeholder="Qual produto você quer? Ex.: joelheira articulada">' +
     '<input id="bp-contato" maxlength="80" autocomplete="off" ' +
     'placeholder="Seu e-mail (opcional, pra avisar da resposta)">' +
+    '<button id="bp-push" type="button">🔔 Quero ser avisado na tela quando ficar pronto</button>' +
     '<button id="bp-enviar" type="submit">Pedir pra procurar</button>' +
     '<p class="bp-aviso">#publi · Página de afiliado: posso ganhar comissão ' +
     "nas compras pelos links, sem custo extra pra você. O contato é opcional e " +
@@ -85,6 +88,8 @@
   var campoProduto = caixa.querySelector("#bp-produto");
   var campoContato = caixa.querySelector("#bp-contato");
   var botaoEnviar = caixa.querySelector("#bp-enviar");
+  var botaoPush = caixa.querySelector("#bp-push");
+  var assinaturaPush = null;
   var timer = null;
 
   function esc(s) {
@@ -187,29 +192,34 @@
   // ao abrir a pagina), explicando que e para avisar quando a oferta estiver
   // pronta. Se negar ou nao suportar, o pedido segue sem push.
   function prepararPush() {
+    if (assinaturaPush) return Promise.resolve(assinaturaPush);
     if (!("serviceWorker" in navigator) || !("PushManager" in window) ||
         !("Notification" in window)) return Promise.resolve(null);
+    if (Notification.permission === "denied") return Promise.resolve(null);
+    // Pedir a permissao ja, ainda dentro do clique: depois de operacao
+    // assincrona o navegador pode suprimir o pedido sem mostrar nada.
+    var pedir = Notification.permission === "granted"
+      ? Promise.resolve("granted")
+      : Notification.requestPermission();
     var limite = new Promise(function (res) {
       setTimeout(function () { res(null); }, 9000);
     });
-    var fluxo = navigator.serviceWorker.register("/chat-sw.js")
+    var fluxo = pedir.then(function (permissao) {
+        if (permissao !== "granted") return null;
+        return navigator.serviceWorker.register("/chat-sw.js");
+      })
       .then(function (reg) {
-        if (Notification.permission === "denied") return null;
-        var pedir = Notification.permission === "granted"
-          ? Promise.resolve("granted")
-          : Notification.requestPermission();
-        return pedir.then(function (permissao) {
-          if (permissao !== "granted") return null;
-          return reg.pushManager.getSubscription().then(function (existente) {
-            return existente || reg.pushManager.subscribe({
-              userVisibleOnly: true,
-              applicationServerKey: chaveVapid()
-            });
+        if (!reg) return null;
+        return reg.pushManager.getSubscription().then(function (existente) {
+          return existente || reg.pushManager.subscribe({
+            userVisibleOnly: true,
+            applicationServerKey: chaveVapid()
           });
         });
       })
       .then(function (assinatura) {
-        return assinatura ? assinatura.toJSON() : null;
+        assinaturaPush = assinatura ? assinatura.toJSON() : null;
+        return assinaturaPush;
       })
       .catch(function () { return null; });
     return Promise.race([fluxo, limite]);
@@ -223,6 +233,14 @@
     if (!iniciou) {
       iniciou = true;
       if (!restaurar()) saudacao();
+      if ("Notification" in window && Notification.permission === "granted") {
+        prepararPush().then(function (assinatura) {
+          if (assinatura) {
+            botaoPush.classList.add("ativo");
+            botaoPush.textContent = "🔔 Aviso na tela ativado ✓";
+          }
+        });
+      }
     }
   }
   function fecharCaixa() {
@@ -237,6 +255,27 @@
   // Clique na notificacao push abre a pagina com ?chat=1: caixa ja aberta.
   if (/[?&]chat=1/.test(location.search)) abrirCaixa();
   caixa.querySelector("#bp-fechar").addEventListener("click", fecharCaixa);
+
+  botaoPush.addEventListener("click", function () {
+    botaoPush.disabled = true;
+    botaoPush.textContent = "🔔 Ativando o aviso na tela...";
+    prepararPush().then(function (assinatura) {
+      botaoPush.disabled = false;
+      if (assinatura) {
+        botaoPush.classList.add("ativo");
+        botaoPush.textContent = "🔔 Aviso na tela ativado ✓";
+      } else if ("Notification" in window && Notification.permission === "denied") {
+        botaoPush.textContent = "🔔 Notificação bloqueada no navegador";
+        msg("A notificação está bloqueada para esta página no seu navegador. " +
+          "Sem problema: a resposta fica aqui na caixa e, se você deixar o " +
+          "e-mail, aviso por lá também.");
+      } else {
+        botaoPush.textContent = "🔔 Quero ser avisado na tela quando ficar pronto";
+        msg("Não consegui ativar o aviso na tela agora. A resposta fica aqui " +
+          "na caixa e, se você deixar o e-mail, aviso por lá também.");
+      }
+    });
+  });
 
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
