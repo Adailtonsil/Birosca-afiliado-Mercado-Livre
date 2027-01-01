@@ -1,0 +1,378 @@
+{
+  "guias": [
+    {
+      "categoria": "Saúde e bem-estar",
+      "criterios": [
+        "Meça antes de comprar: circunferência da perna para joelheira, braço para a braçadeira do aparelho de pressão.",
+        "Confira alimentação e pilha: aparelho parado por falta de pilha não ajuda na hora da necessidade.",
+        "Desconfie de promessa de cura. Item de bem-estar alivia e acompanha; tratamento é com profissional de saúde.",
+        "Guarde os aparelhos juntos e acessíveis, não no fundo do armário."
+      ],
+      "descricao": "Joelheira, termômetro, massageador e kit de pressão: para que serve cada item de saúde em casa, o que conferir antes de comprar e quando procurar médico.",
+      "faq": [
+        {
+          "pergunta": "Aparelho de pressão doméstico é confiável?",
+          "resposta": "Ele ajuda no acompanhamento em casa quando usado do jeito certo: sentado, braço apoiado, depois de descansar alguns minutos. Valores repetidos muito altos ou sintomas como dor no peito e falta de ar pedem atendimento, não nova medição."
+        },
+        {
+          "pergunta": "Joelheira resolve dor no joelho?",
+          "resposta": "Ela dá firmeza e conforto durante a atividade, mas não trata a causa da dor. Dor forte, inchaço, travamento ou joelho que falseia precisam de avaliação médica."
+        }
+      ],
+      "intro": [
+        "Depois dos 45, alguns itens de saúde em casa deixam de ser luxo e viram parte da rotina: medir a pressão, conferir a temperatura, dar firmeza ao joelho na caminhada e aliviar a tensão das costas no fim do dia. Nesta página reunimos as ofertas dessa categoria que estão na vitrine, com explicação simples de para que serve cada uma.",
+        "Nenhum aparelho doméstico substitui consulta médica. O valor deles é acompanhar: anotar a pressão ao longo das semanas, perceber a febre subindo, notar se o joelho aguenta a caminhada. Com esses registros, a conversa com o médico fica muito mais precisa."
+      ],
+      "slug": "saude-e-bem-estar-em-casa",
+      "titulo": "Saúde e bem-estar em casa depois dos 45: o que vale ter"
+    },
+    {
+      "categoria": "Casa e cozinha prática",
+      "criterios": [
+        "Confira medida e compatibilidade: diâmetro da frigideira, tipo de fogão, tamanho dos sacos.",
+        "Veja o que vem na caixa, peça por peça, principalmente em kit multifuncional.",
+        "Material que vai ao fogo ou à boca pede orientação de conservação clara no anúncio.",
+        "Pense na limpeza: item difícil de lavar acaba encostado."
+      ],
+      "descricao": "Frigideira antiaderente, cortador de legumes, sacos a vácuo e mini aspirador: como escolher itens de casa e cozinha que realmente facilitam a rotina.",
+      "faq": [
+        {
+          "pergunta": "Frigideira de cerâmica gruda com o tempo?",
+          "resposta": "O revestimento dura mais com fogo baixo ou médio, utensílio de silicone ou madeira e lavagem depois de esfriar. Choque térmico e esponja abrasiva encurtam a vida de qualquer antiaderente."
+        },
+        {
+          "pergunta": "Saco a vácuo estraga a roupa guardada?",
+          "resposta": "Roupa limpa e bem seca guarda bem. O problema é guardar peça úmida ou suja, que pega cheiro. Para item que amassa fácil, o vácuo forte pode marcar o tecido."
+        }
+      ],
+      "intro": [
+        "Item bom de casa e cozinha é o que você usa toda semana, não o que fica guardado. Nesta categoria entram utensílios que cortam tempo de preparo, facilitam a limpeza e liberam espaço no armário e no guarda-roupa.",
+        "Antes de comprar, pense no seu tamanho de família e no espaço disponível. Frigideira de 24 cm é perfeita para uma ou duas pessoas e pequena para família grande; saco a vácuo só ajuda se houver onde guardar o volume reduzido."
+      ],
+      "slug": "casa-e-cozinha-pratica",
+      "titulo": "Casa e cozinha prática: itens que economizam tempo todo dia"
+    },
+    {
+      "categoria": "Conforto e cama",
+      "criterios": [
+        "Meça largura, comprimento e altura do colchão antes de capa e jogo de cama.",
+        "Confira quantas peças vêm no jogo e o tamanho da fronha.",
+        "Travesseiro: compare a altura com o que você já usa e dorme bem.",
+        "Veja instruções de lavagem; peça lavável em máquina facilita a higiene."
+      ],
+      "descricao": "Como escolher capa protetora de colchão, jogo de cama, travesseiro e manta nas medidas certas para dormir melhor sem gastar à toa.",
+      "faq": [
+        {
+          "pergunta": "Capa impermeável esquenta a cama?",
+          "resposta": "A capa fica por baixo do lençol e a sensação muda pouco na maioria dos modelos matelados. O ganho é proteger o colchão de líquido e poeira, prolongando a vida dele."
+        },
+        {
+          "pergunta": "Como saber a altura certa do travesseiro?",
+          "resposta": "Deitado de lado, a cabeça deve ficar alinhada com a coluna, sem cair nem levantar demais. Se acorda com dor no pescoço, a altura atual provavelmente não é a ideal."
+        }
+      ],
+      "intro": [
+        "Dormir bem depois dos 45 passa muito pela cama: colchão protegido, lençol que não solta, travesseiro na altura certa e uma manta macia para a noite fria. São itens baratos perto do preço de um colchão novo e que mudam o conforto de todo dia.",
+        "O erro mais comum nessa categoria é medida. Capa, lençol e fronha têm tamanho certo para cada cama, e travesseiro alto demais força o pescoço tanto quanto o baixo demais. Meça antes e compare com o anúncio."
+      ],
+      "slug": "conforto-e-cama",
+      "titulo": "Conforto e cama: capa de colchão, jogo de cama, travesseiro e manta"
+    },
+    {
+      "categoria": "Churrasco, pesca e ferramentas",
+      "criterios": [
+        "Confira a lista completa de itens inclusos em qualquer kit.",
+        "Veja medidas reais: tamanho da tábua, comprimento da vara, encaixe da catraca.",
+        "Produto personalizado tem prazo de produção e troca mais limitada.",
+        "Depois do uso, seque e guarde direito: umidade é o maior inimigo de ferramenta e molinete."
+      ],
+      "descricao": "Tábua de churrasco personalizada, kit de pesca, lanterna tática e kit de ferramentas: o que conferir para não comprar equipamento errado.",
+      "faq": [
+        {
+          "pergunta": "Kit de pesca completo serve para iniciante?",
+          "resposta": "Serve, porque já traz vara e molinete combinados e evita comprar peça errada separada. Confira a resistência da vara para o tamanho de peixe do lugar onde você pesca."
+        },
+        {
+          "pergunta": "Kit de 46 peças resolve reparo em casa?",
+          "resposta": "Resolve aperto, montagem e reparo simples do dia a dia. Serviço pesado, parafuso travado ou obra pedem ferramenta maior e mais robusta."
+        }
+      ],
+      "intro": [
+        "Esta categoria junta o lazer e o conserto: churrasco de domingo, pescaria no rio ou no pesqueiro, lanterna para emergência e o kit de ferramentas que resolve o reparo simples sem chamar ajuda para tudo.",
+        "Em equipamento, o anúncio costuma exagerar. Alcance de lanterna, resistência de vara e quantidade de peças merecem leitura fria das especificações, não só do título. Confira item por item o que vem no kit."
+      ],
+      "slug": "churrasco-pesca-e-ferramentas",
+      "titulo": "Churrasco, pesca e ferramentas: equipamento para o fim de semana e reparo em casa"
+    },
+    {
+      "categoria": "Carro e celular sem complicação",
+      "criterios": [
+        "Confira compatibilidade com seu celular: tamanho de tela, entrada e carga rápida.",
+        "Compressor: veja pressão máxima, adaptadores e forma de recarga.",
+        "Power bank: capacidade real, portas de saída e peso para carregar.",
+        "Suporte veicular não pode tapar a visão da rua nem exigir mexer no celular dirigindo."
+      ],
+      "descricao": "Compressor portátil para pneu, suporte veicular para GPS, power bank e carregador turbo: como escolher acessórios de carro e celular sem erro de compatibilidade.",
+      "faq": [
+        {
+          "pergunta": "Compressor portátil enche pneu de carro?",
+          "resposta": "Ele calibra e completa a pressão de pneu de carro, moto e bicicleta, que é o uso do dia a dia. Pneu furado ou totalmente vazio é outro problema e pede borracheiro ou estepe."
+        },
+        {
+          "pergunta": "Power bank de 20000mAh carrega quantas vezes?",
+          "resposta": "Depende da bateria do celular, mas em geral são várias recargas completas. Parte da capacidade se perde na conversão, então o número real é menor que a conta simples."
+        }
+      ],
+      "intro": [
+        "Acessório de carro e celular bom é o que resolve na hora do aperto: pneu baixo de manhã, celular sem bateria na estrada, GPS visível sem segurar o aparelho. Nesta categoria estão os itens mais procurados para quem dirige todo dia.",
+        "O ponto crítico aqui é compatibilidade: tamanho da tela para o suporte, padrão de carga rápida do celular, pressão que o compressor alcança. Conferir isso antes evita a compra que volta para a gaveta."
+      ],
+      "slug": "carro-e-celular-sem-complicacao",
+      "titulo": "Carro e celular sem complicação: compressor, suporte e carregadores"
+    },
+    {
+      "categoria": "Beleza e cuidado para mulher 45+",
+      "criterios": [
+        "Confira tamanho e quantidade: kit com duas unidades muda a conta do preço.",
+        "Veja modo de uso e para qual tipo de pele ou cabelo é indicado.",
+        "Introduza um produto novo por vez para identificar irritação.",
+        "Mancha que muda, coceira persistente ou queda de cabelo pedem dermatologista."
+      ],
+      "descricao": "Protetor solar FPS 60, kit Revitalift, máscaras de tratamento e escova secadora: rotina simples de beleza para pele e cabelo maduros.",
+      "faq": [
+        {
+          "pergunta": "Protetor solar precisa mesmo em dia nublado?",
+          "resposta": "Precisa. A radiação que mancha e envelhece a pele atravessa nuvem e vidro. Aplicar de manhã e reaplicar se ficar no sol é o hábito que mais protege a pele madura."
+        },
+        {
+          "pergunta": "Sérum e creme noturno podem ser usados juntos?",
+          "resposta": "No kit, a proposta é sérum e creme em momentos da rotina, seguindo o modo de uso do fabricante. Se a pele arder ou descamar, suspenda e procure orientação."
+        }
+      ],
+      "intro": [
+        "Depois dos 45, a rotina de beleza que funciona é a simples e constante: protetor solar todo dia, hidratação da pele, cuidado com o cabelo ressecado e um jeito prático de arrumar o cabelo em casa. Nesta categoria reunimos os itens dessa rotina que estão em oferta.",
+        "Cosmético não faz milagre e resultado é gradual. O que mais protege a pele madura continua sendo o protetor solar diário; o restante entra como complemento, um produto de cada vez para saber o que funciona para você."
+      ],
+      "slug": "beleza-e-cuidado-mulher-45",
+      "titulo": "Beleza e cuidado para mulher 45+: pele, cabelo e proteção diária"
+    }
+  ],
+  "produtos": {
+    "13": {
+      "conferir": [
+        "Confira as 4 cabeças inclusas e o que vem na caixa",
+        "Veja a cor enviada, pois o anúncio traz opções variadas",
+        "Não use sobre lesão, varizes inflamadas ou dor sem diagnóstico"
+      ],
+      "tituloSeo": "Massageador pistola elétrico para costas, ombros e pernas",
+      "uso": "Para aliviar a tensão muscular depois do trabalho, da caminhada ou do treino, sem depender de outra pessoa. As 6 velocidades e as 4 cabeças permitem trocar a intensidade e o formato conforme a região: costas, ombros, coxas e panturrilhas. Comece na velocidade mais baixa, não fique parado num ponto só e evite ossos, articulações e áreas machucadas."
+    },
+    "14": {
+      "conferir": [
+        "Confira o tamanho da braçadeira (22 a 32 cm) em relação ao seu braço",
+        "Veja alimentação por pilha AAA ou USB e o que acompanha o kit",
+        "Aparelho doméstico ajuda no acompanhamento, mas não substitui consulta nem muda remédio por conta própria"
+      ],
+      "tituloSeo": "Kit com aparelho de pressão, oxímetro e termômetro para casa",
+      "uso": "Para quem já acompanha a pressão em casa e quer deixar os aparelhos básicos juntos, num lugar só. O kit reúne medidor de pressão, oxímetro de dedo e termômetro, o trio mais usado no controle da família depois dos 45. Meça a pressão sentado, com o braço apoiado e depois de alguns minutos de descanso, e anote os valores para mostrar ao médico."
+    },
+    "15": {
+      "conferir": [
+        "Meça a circunferência da perna e compare com a tabela de tamanhos P, M, G e GG do anúncio",
+        "Confira se o suporte é lateral articulado, como o anunciado, e não só tecido elástico",
+        "Dor forte, inchaço ou joelho que trava pedem avaliação médica; joelheira não trata a causa"
+      ],
+      "tituloSeo": "Joelheira articulada de neoprene para caminhada e treino",
+      "uso": "Para quem sente o joelho inseguro na caminhada, no treino ou no trabalho em pé e quer uma firmeza a mais sem travar a perna. O suporte lateral articulado acompanha o movimento de dobrar e esticar, e as tiras ajustáveis deixam você apertar do seu jeito. Vista antes da atividade, ajuste sem estrangular a circulação e tire se formigar ou apertar demais."
+    },
+    "16": {
+      "conferir": [
+        "Confira a distância de medição recomendada e a faixa de 32 a 45 °C",
+        "Veja o tipo de pilha (AAA) e se ela acompanha o aparelho",
+        "Febre alta persistente ou criança prostrada pedem atendimento; o termômetro só mede"
+      ],
+      "tituloSeo": "Termômetro infravermelho sem contato para medir febre em casa",
+      "uso": "Para medir a temperatura de adulto e criança sem encostar na pele, útil de madrugada ou com criança dormindo. A leitura é rápida, o display é fácil de enxergar e a memória guarda as últimas medições para acompanhar se a febre está subindo ou caindo. Aponte para a testa na distância indicada no anúncio e repita a medição se o valor parecer fora do esperado."
+    },
+    "17": {
+      "conferir": [
+        "Confira todas as peças e lâminas inclusas no anúncio",
+        "Veja se o recipiente e os acessórios são do tamanho que você espera",
+        "Lâmina afiada pede cuidado redobrado na lavagem"
+      ],
+      "tituloSeo": "Cortador e ralador de legumes 16 em 1 para salada e refogado",
+      "uso": "Para quem cozinha todo dia e quer cortar cebola, cenoura, batata e outros legumes em cubos, fatias ou fios sem passar tanto tempo na tábua. As lâminas intercambiáveis trocam o tipo de corte e o recipiente coletor segura a bagunça na bancada. Use o protetor de dedos, lave as lâminas com cuidado e guarde fora do alcance de criança."
+    },
+    "18": {
+      "conferir": [
+        "Confirme o diâmetro de 24 cm e se serve no seu fogão",
+        "Confira as orientações de conservação do revestimento cerâmico",
+        "Veja a cor cinza e o tipo de cabo no anúncio"
+      ],
+      "tituloSeo": "Frigideira de cerâmica 24 cm antiaderente para gás e indução",
+      "uso": "Para o dia a dia de quem cozinha pouco por vez: ovo, omelete, carne, legumes e molho sem grudar e usando pouco óleo. O tamanho de 24 cm atende bem uma ou duas pessoas e o fundo serve para fogão a gás e indução. Use fogo baixo ou médio, utensílio de silicone ou madeira e deixe esfriar antes de lavar para cuidar do revestimento."
+    },
+    "19": {
+      "conferir": [
+        "Confira a autonomia da bateria e os acessórios inclusos",
+        "Veja se o filtro é lavável e se há filtro reserva",
+        "Não espere o desempenho de aspirador grande em tapete alto"
+      ],
+      "tituloSeo": "Mini aspirador portátil recarregável para carro e cantos da casa",
+      "uso": "Para limpar migalha e poeira do carro, do sofá e dos cantos onde o aspirador grande não chega. Ele aspira e também sopra, funciona sem fio e carrega por USB, então fica guardado no porta-luvas ou na gaveta. Esvazie o reservatório e lave o filtro com frequência para não perder força de sucção."
+    },
+    "20": {
+      "conferir": [
+        "Confira as medidas do casal padrão e a altura que a capa cobre",
+        "Veja se é impermeável de verdade e como deve ser lavada",
+        "Colchão queen ou king pede outro tamanho"
+      ],
+      "tituloSeo": "Capa protetora impermeável para colchão box casal padrão",
+      "uso": "Para proteger o colchão de líquido derramado, poeira e desgaste, prolongando a vida de um item caro de trocar. A capa matelada impermeável veste o colchão box casal padrão e fica por baixo do lençol, sem mudar a sensação da cama. Meça largura, comprimento e altura do seu colchão antes, porque capa apertada rasga e capa folgada embolota."
+    },
+    "21": {
+      "conferir": [
+        "Confira as medidas exatas e a cor cereja nas opções",
+        "Veja as orientações de lavagem da microfibra",
+        "Manta não substitui edredom em frio forte"
+      ],
+      "tituloSeo": "Manta de microfibra casal macia e quentinha para cama e sofá",
+      "uso": "Para noite fria, filme no sofá e aquela cochilada depois do almoço, sem o peso de um cobertor grosso. A microfibra é macia, esquenta bem e a manta casal cobre duas pessoas ou dobra para ficar mais grossa sobre uma só. Confira as medidas de 2,20 por 2,00 m e lave separada nas primeiras vezes para soltar menos pelo."
+    },
+    "22": {
+      "conferir": [
+        "Confira como enviar o nome da personalização e o prazo de produção",
+        "Veja o tamanho da tábua no anúncio",
+        "Produto personalizado costuma ter troca mais limitada"
+      ],
+      "tituloSeo": "Tábua de churrasco personalizada com nome, garfo e faca",
+      "uso": "Para servir a carne no churrasco de domingo numa peça bonita e também como presente para quem comanda a churrasqueira. A tábua de madeira vem personalizada com nome e acompanha garfo e faca. Depois do uso, lave à mão, seque bem e de vez em quando passe óleo mineral para a madeira não rachar."
+    },
+    "23": {
+      "conferir": [
+        "Confira a lista completa das 46 peças e medidas dos soquetes",
+        "Veja o encaixe da catraca (1/4) para o seu uso",
+        "Guarde no estojo seco para não enferrujar"
+      ],
+      "tituloSeo": "Kit de ferramentas 46 peças com catraca e soquetes em estojo",
+      "uso": "Para resolver aperto e montagem em casa e no carro sem chamar ajuda para tudo: móvel, bicicleta, eletrodoméstico e reparo simples. São 46 peças com chave catraca de 1/4 e soquetes de 4 a 14 mm, tudo guardado no estojo para não espalhar pela gaveta. Para serviço pesado ou parafuso muito travado, ferramenta maior e mais robusta continua sendo o caminho."
+    },
+    "24": {
+      "conferir": [
+        "Confira todos os itens inclusos no kit, um por um",
+        "Veja a resistência da vara (14 lb) para o peixe que você pesca",
+        "Cor pode ser aleatória, como avisa o anúncio"
+      ],
+      "tituloSeo": "Kit de pesca completo com vara telescópica de 1,7 m e molinete",
+      "uso": "Para quem quer voltar a pescar no rio, na represa ou no pesqueiro sem montar o equipamento peça por peça. O kit já traz vara telescópica de 1,7 m e molinete, e a vara fechada cabe fácil no carro. Depois da pescaria, seque vara e molinete antes de guardar para não enferrujar nem travar."
+    },
+    "25": {
+      "conferir": [
+        "Confira autonomia da bateria e modos de iluminação no anúncio",
+        "Desconfie de alcance exagerado no título e veja as especificações reais",
+        "Veja se acompanha cabo de recarga"
+      ],
+      "tituloSeo": "Lanterna tática recarregável USB-C com zoom para emergência e pesca",
+      "uso": "Para deixar no carro, na caixa de ferramentas ou levar para pesca, camping e trilha, com luz forte quando falta energia ou o caminho está escuro. O zoom telescópico ajusta o foco entre espalhar a luz e mirar longe, e a recarga é por USB-C. Mantenha carregada e teste de vez em quando, porque lanterna de emergência só serve se funcionar na hora."
+    },
+    "26": {
+      "conferir": [
+        "Confira a pressão máxima (até 150 psi) e os adaptadores inclusos",
+        "Veja a forma de alimentação e recarga da bateria",
+        "Encher pneu totalmente vazio ou furado é outro problema; compressor não conserta furo"
+      ],
+      "tituloSeo": "Compressor portátil digital para calibrar pneu de carro, moto e bike",
+      "uso": "Para manter pneu calibrado sem depender do posto e para sair do sufoco quando o pneu amanhece baixo. O visor digital mostra a pressão durante o enchimento e o aparelho serve para carro, moto e bicicleta, com lanterna embutida para uso à noite. Calibre com o pneu frio e siga a pressão indicada na porta do carro ou no manual, não a do pneu."
+    },
+    "27": {
+      "conferir": [
+        "Confira a compatibilidade com telas de 4,5 a 6,5 polegadas",
+        "Veja se a ventosa adere ao seu painel, que pode ser texturizado",
+        "Nunca mexa no celular com o carro andando"
+      ],
+      "tituloSeo": "Suporte de celular veicular com ventosa para GPS no carro",
+      "uso": "Para usar o GPS com o celular firme e visível, sem segurar o aparelho nem tirar a mão do volante. A ventosa fixa no painel ou no para-brisa, o encaixe gira para ajustar o ângulo e a trava segura o celular em buraco e curva. Limpe bem a superfície antes de fixar e confira se o suporte não tapa sua visão da rua."
+    },
+    "28": {
+      "conferir": [
+        "Confira as portas de saída, o cabo incluso e a compatibilidade",
+        "Veja peso e tamanho, pois 20000mAh não é dos menores",
+        "Em avião, power bank vai na bagagem de mão, nunca despachado"
+      ],
+      "tituloSeo": "Power bank de 20000mAh com display para várias recargas do celular",
+      "uso": "Para viagem, trabalho na rua e falta de energia em casa, com carga para recarregar o celular várias vezes. A capacidade de 20000mAh e a saída de 20W carregam rápido os aparelhos compatíveis, e o display mostra quanta carga resta. Carregue o power bank depois de usar e não deixe meses esquecido na gaveta, porque bateria parada perde vida útil."
+    },
+    "29": {
+      "conferir": [
+        "Confira a compatibilidade com o seu celular e a voltagem suportada",
+        "Veja o comprimento do cabo (1 m) para o seu painel",
+        "Potência anunciada se divide quando duas saídas são usadas juntas"
+      ],
+      "tituloSeo": "Carregador veicular turbo USB-C para carro e caminhão",
+      "uso": "Para quem passa o dia dirigindo e usa o celular para GPS e trabalho, carregando rápido pelo acendedor do carro ou caminhão. O kit traz carregador com saídas USB e USB-C e cabo USB-C de 1 m. Confira se o seu celular aceita carga rápida nesse padrão, porque sem compatibilidade ele carrega no ritmo comum."
+    },
+    "3": {
+      "conferir": [
+        "Confira os tamanhos M, G e GG e quantos vêm de cada um",
+        "Veja se a bomba manual está inclusa no kit",
+        "Roupa guardada deve estar limpa e bem seca para não pegar cheiro"
+      ],
+      "tituloSeo": "Sacos a vácuo reutilizáveis com bomba para guardar roupa e cobertor",
+      "uso": "Para liberar espaço no guarda-roupa guardando cobertor, edredom e roupa de outra estação, e para caber mais na mala de viagem. O kit traz 10 sacos de tamanhos variados com bomba manual para tirar o ar, e os sacos são reutilizáveis. Não encha além do limite indicado, feche bem o zíper e guarde longe de objeto pontiagudo que fure o plástico."
+    },
+    "30": {
+      "conferir": [
+        "Confira os tamanhos: sérum 30 ml e creme 49 g",
+        "Veja o modo de uso e recomendações por tipo de pele",
+        "Resultado de cosmético é gradual e varia de pessoa para pessoa"
+      ],
+      "tituloSeo": "Kit Revitalift Hialurônico com sérum e creme noturno para pele madura",
+      "uso": "Para uma rotina simples de cuidado com a pele madura: sérum preenchedor de 30 ml e creme facial noturno de 49 g, com ácido hialurônico para hidratação e ajuda na aparência das rugas. Use o sérum com a pele limpa e o creme à noite, sem misturar muitos produtos novos de uma vez para saber o que funciona para você."
+    },
+    "31": {
+      "conferir": [
+        "Confira o tamanho de cada máscara e o total de 400 g",
+        "Veja o modo de aplicação e para quais tipos de cabelo é indicado",
+        "Produto cosmético não trata queda nem doença do couro cabeludo"
+      ],
+      "tituloSeo": "Máscaras Braé Stages de nutrição e hidratação para cabelo ressecado",
+      "uso": "Para recuperar maciez e brilho de cabelo ressecado por química, secador ou sol, dentro da rotina de cuidado em casa. O pack traz duas máscaras, uma de nutrição e outra de hidratação, para alternar conforme o cabelo pede. Aplique no comprimento, evite a raiz se o cabelo for oleoso e respeite o tempo indicado no pote."
+    },
+    "32": {
+      "conferir": [
+        "Confira que o kit traz 2 unidades de 40 g",
+        "Veja o modo de aplicação e reaplicação recomendados",
+        "Mancha que muda de cor ou tamanho pede dermatologista"
+      ],
+      "tituloSeo": "Protetor solar facial FPS 60 L'Oréal Expertise para uso diário",
+      "uso": "Para proteger o rosto todos os dias, que é o cuidado mais importante contra mancha e envelhecimento precoce da pele. O kit traz dois protetores faciais FPS 60 de 40 g, em fórmula pensada também para pele madura. Aplique uma camada generosa de manhã, reaplique ao longo do dia se ficar no sol e não esqueça pescoço e orelhas."
+    },
+    "33": {
+      "conferir": [
+        "Confira os níveis de temperatura e a voltagem bivolt",
+        "Veja o tamanho da escova para o comprimento do seu cabelo",
+        "Calor frequente pede protetor térmico antes"
+      ],
+      "tituloSeo": "Escova secadora Mondial 1300W bivolt que seca e modela",
+      "uso": "Para arrumar o cabelo em casa sem segurar secador numa mão e escova na outra. A escova secadora de 1300W seca e modela ao mesmo tempo, é bivolt para usar em qualquer tomada e tem níveis de temperatura e velocidade. Use com o cabelo já tirado o excesso de água e finalize com ar frio se o modelo tiver essa função."
+    },
+    "5": {
+      "conferir": [
+        "Confira o tamanho escolhido (solteiro, casal, queen ou king) e as medidas",
+        "Veja quantas peças vêm no jogo do tamanho selecionado",
+        "Confira a cor entre as opções do anúncio antes de fechar"
+      ],
+      "tituloSeo": "Jogo de cama casal 400 fios com elástico e fronha ponto palito",
+      "uso": "Para trocar o jogo de cama por um tecido macio, de toque acetinado, que não fica soltando do colchão durante a noite. O lençol com elástico prende nas bordas e a fronha tem acabamento em ponto palito, aquele detalhe que deixa a cama com cara de arrumada. Lave no modo delicado com sabão neutro para conservar cor e toque por mais tempo."
+    },
+    "6": {
+      "conferir": [
+        "Confira a medida 45x65 e a fronha indicada (50x70)",
+        "Veja se a lavagem pode ser integral na máquina",
+        "Quem prefere travesseiro firme deve conferir a densidade anunciada"
+      ],
+      "tituloSeo": "Kit com 2 travesseiros antialérgicos laváveis 45x65",
+      "uso": "Para renovar os travesseiros da casa com um par macio, de fibra siliconada com toque de pluma, sem origem animal. São antialérgicos e laváveis, o que ajuda quem acorda espirrando ou quer higienizar com frequência. Travesseiro muito alto ou muito baixo força o pescoço, então compare a altura com o que você já usa e dorme bem."
+    }
+  }
+}
