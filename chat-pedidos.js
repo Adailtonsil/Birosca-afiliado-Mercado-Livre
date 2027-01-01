@@ -13,6 +13,8 @@
     "@keyframes bp-pulsa{0%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 0 rgba(255,214,0,.75)}70%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 18px rgba(255,214,0,0)}100%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 0 rgba(255,214,0,0)}}",
     "@keyframes bp-balanca{0%,86%,100%{rotate:0deg}89%{rotate:-2.5deg}92%{rotate:2.5deg}95%{rotate:-1.5deg}98%{rotate:1deg}}",
     "@media(prefers-reduced-motion:reduce){#bp-botao{animation:none}}",
+    "#bp-fundo{position:fixed;inset:0;z-index:9997;background:rgba(0,0,0,.55);display:none}",
+    "#bp-fundo.aberta{display:block}",
     "#bp-caixa{position:fixed;right:16px;bottom:76px;z-index:9999;width:min(360px,calc(100vw - 24px));max-height:min(560px,calc(100dvh - 96px));display:none;flex-direction:column;background:#fff;color:#1a1a1a;border:1px solid #ddd;border-radius:16px;box-shadow:0 10px 34px rgba(0,0,0,.3);font:400 15px/1.45 Arial,sans-serif;overflow:hidden}",
     "#bp-caixa.aberta{display:flex}",
     "#bp-topo{background:#ffe600;padding:12px 14px;font-weight:700;display:flex;justify-content:space-between;align-items:center}",
@@ -27,7 +29,7 @@
     "#bp-enviar{background:#1a1a1a;color:#ffe600;border:0;border-radius:10px;padding:12px;font-weight:700;font-size:15px;cursor:pointer}",
     "#bp-enviar:disabled{opacity:.5}",
     ".bp-aviso{font-size:12px;color:#555;margin:0}",
-    "@media(max-width:560px){#bp-caixa{right:8px;left:8px;width:auto;bottom:70px;max-height:calc(100dvh - 86px)}}"
+    "@media(max-width:560px){#bp-caixa{right:8px;left:8px;width:auto;bottom:70px;max-height:calc(100dvh - 86px)}#bp-botao{right:8px;left:8px;bottom:10px;text-align:center}}"
   ].join("\n");
   var estilo = document.createElement("style");
   estilo.textContent = css;
@@ -62,6 +64,9 @@
     '<p class="bp-aviso">#publi · Página de afiliado: posso ganhar comissão ' +
     "nas compras pelos links, sem custo extra pra você. O contato é opcional e " +
     "usado só pra avisar quando a resposta chegar.</p></form>";
+  var fundo = document.createElement("div");
+  fundo.id = "bp-fundo";
+  document.body.appendChild(fundo);
   document.body.appendChild(botao);
   document.body.appendChild(caixa);
 
@@ -204,20 +209,24 @@
   function abrirCaixa() {
     botao.classList.add("bp-visto"); // ja percebeu: para a animacao chamativa
     caixa.classList.add("aberta");
+    fundo.classList.add("aberta"); // preto semitransparente atras, destaca o chat
     if (!iniciou) {
       iniciou = true;
       if (!restaurar()) saudacao();
     }
   }
+  function fecharCaixa() {
+    caixa.classList.remove("aberta");
+    fundo.classList.remove("aberta");
+  }
   botao.addEventListener("click", function () {
-    if (caixa.classList.contains("aberta")) caixa.classList.remove("aberta");
+    if (caixa.classList.contains("aberta")) fecharCaixa();
     else abrirCaixa();
   });
+  fundo.addEventListener("click", fecharCaixa);
   // Clique na notificacao push abre a pagina com ?chat=1: caixa ja aberta.
   if (/[?&]chat=1/.test(location.search)) abrirCaixa();
-  caixa.querySelector("#bp-fechar").addEventListener("click", function () {
-    caixa.classList.remove("aberta");
-  });
+  caixa.querySelector("#bp-fechar").addEventListener("click", fecharCaixa);
 
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
