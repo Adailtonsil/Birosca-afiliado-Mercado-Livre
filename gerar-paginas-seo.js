@@ -442,6 +442,7 @@ ${relacionados
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="only light">
 
   <title>${escaparHtml(tituloPagina)}</title>
   <meta name="description" content="${escaparHtml(descricaoCurta)}">
@@ -633,6 +634,7 @@ function gerarHtmlGuia(guia, produtos, slugsPorId) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="only light">
   <title>${escaparHtml(guia.titulo)} | Birosca Afiliado</title>
   <meta name="description" content="${escaparHtml(guia.descricao)}">
   <link rel="canonical" href="${urlCanonica}">
@@ -811,6 +813,7 @@ function gerarHtmlCatalogo(produtos, slugsPorId) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="only light">
 
   <title>Ofertas do Mercado Livre para depois dos 45 | Birosca Afiliado</title>
   <meta name="description" content="${escaparHtml(descricaoCatalogo)}">

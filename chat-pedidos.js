@@ -7,6 +7,7 @@
   // Chave publica VAPID (a privada fica fora do repo, com a Muse).
   var VAPID_PUBLICA = "BDFdwB56Aog7daY0ONbXODrOVjZ5XKGSPc7TM1NuabKm36ZxMq505qxWMFBJEIMpVv5_f7q9ZsYArvSnAnknqnQ";
   var css = [
+    ":root{color-scheme:only light}",
     "#bp-botao{position:fixed;right:16px;bottom:16px;z-index:9998;background:#ffe600;color:#1a1a1a;border:2px solid #1a1a1a;border-radius:999px;padding:12px 18px;font:700 15px/1.2 Arial,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;transform-origin:bottom right;animation:bp-entra .9s cubic-bezier(.28,1.6,.4,1) .4s both,bp-pulsa 1.6s ease-out 1.6s infinite,bp-balanca 5s ease-in-out 2s infinite}",
     "#bp-botao.bp-visto{animation:none}",
     "@keyframes bp-entra{0%{transform:translateY(90px) scale(.6);opacity:0}60%{transform:translateY(-12px) scale(1.06);opacity:1}80%{transform:translateY(4px) scale(.98)}100%{transform:translateY(0) scale(1);opacity:1}}",
@@ -34,6 +35,15 @@
   var estilo = document.createElement("style");
   estilo.textContent = css;
   document.head.appendChild(estilo);
+
+  // Pagina clara sempre: impede o navegador de forcar modo escuro e
+  // inverter as cores (acontecia no Samsung Internet em tema escuro).
+  if (!document.querySelector('meta[name="color-scheme"]')) {
+    var esquema = document.createElement("meta");
+    esquema.name = "color-scheme";
+    esquema.content = "only light";
+    document.head.appendChild(esquema);
+  }
 
   // Favicon sacolinha de compras (favicon.svg na raiz do site).
   var icone = document.querySelector('link[rel="icon"]');
