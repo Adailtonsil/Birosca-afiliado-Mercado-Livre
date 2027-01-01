@@ -155,6 +155,37 @@
       ],
       "slug": "beleza-e-cuidado-mulher-45",
       "titulo": "Beleza e cuidado para mulher 45+: pele, cabelo e proteção diária"
+    },
+    {
+      "slug": "mais-vendidos-do-mercado-livre",
+      "categoria": "Mais vendidos do Mercado Livre",
+      "produtoIds": [
+        41,
+        42,
+        43
+      ],
+      "titulo": "Mais vendidos do Mercado Livre: creatina, skincare e óleo capilar que o Brasil compra",
+      "descricao": "Os campeões de venda da vitrine: creatina Growth, kit Principia vitamina C com niacinamida e óleo Wella Oil Reflections, com o que conferir antes de comprar cada um.",
+      "intro": [
+        "Nem tudo nesta página é só para depois dos 45. Alguns produtos vendem tanto no Mercado Livre que viraram referência para quem pesquisa antes de comprar: a creatina Growth passa de um milhão de vendas, o kit Principia de vitamina C com niacinamida passa de cem mil e o óleo capilar Wella Oil Reflections é o frasco pequeno que muita gente compra para testar.",
+        "Aqui a curadoria é a mesma do resto da página: nada de fingir teste que não fizemos. Cada produto tem página própria respondendo à dúvida real de quem pesquisa — como tomar, como misturar, se pesa no cabelo fino — e o que conferir no anúncio antes de clicar."
+      ],
+      "criterios": [
+        "Volume de venda alto indica produto conhecido, não garantia de servir para você: leia para quem serve e para quem não serve em cada página.",
+        "Em suplemento e cosmético, compre de loja oficial ou vendedor bem avaliado para fugir de falsificação.",
+        "Compare preço por dose, por ml e por tamanho, não só o preço do frasco menor.",
+        "Suplemento e cosmético não substituem profissional de saúde nem dermatologista."
+      ],
+      "faq": [
+        {
+          "pergunta": "Por que esses produtos estão separados dos guias por categoria?",
+          "resposta": "Porque são campeões de venda que chegam pela busca do nome do produto, não pela categoria. Eles também aparecem nos guias de saúde e beleza da página."
+        },
+        {
+          "pergunta": "Produto mais vendido é sempre a melhor compra?",
+          "resposta": "Não necessariamente. Venda alta mostra que muita gente comprou e que o anúncio é estável, mas o que decide é servir para o seu caso, pelo preço certo. Por isso cada página traz o que conferir antes."
+        }
+      ]
     }
   ],
   "produtos": {
@@ -375,6 +406,276 @@
       "tituloSeo": "Kit com 2 travesseiros antialérgicos laváveis 70x50",
       "uso": "Para renovar os travesseiros da casa com um par macio, de fibra siliconada com toque de pluma, sem origem animal. São antialérgicos e laváveis, o que ajuda quem acorda espirrando ou quer higienizar com frequência. Travesseiro muito alto ou muito baixo força o pescoço, então compare a altura com o que você já usa e dorme bem.",
       "slug": "kit-2-travesseiros-45x65-antialergico-lavavel-fibra-siliconada-toque-de-pluma"
+    },
+    "34": {
+      "tituloSeo": "Palmilha ortopédica 4D para dor no calcanhar: vale a pena para esporão e fascite?",
+      "uso": "Para quem fica em pé ou caminha muito e sente o calcanhar reclamar no fim do dia. A palmilha de espuma anatômica amortece o impacto e apoia o arco do pé dentro do tênis ou sapato, e pode ser recortada para caber no calçado. Não serve como tratamento: se a dor é forte, diária ou vem com inchaço, o caminho é avaliação médica, não palmilha nova.",
+      "conferir": [
+        "Escolha o tamanho certo: 35-40 ou 41-46, e recorte seguindo a palmilha original do calçado",
+        "Confira se o sapato tem espaço: palmilha grossa em calçado justo aperta o pé",
+        "Não espere cura de esporão ou fascite; benefício é conforto e alívio de pressão"
+      ],
+      "faq": [
+        {
+          "pergunta": "Palmilha 4D ajuda mesmo no esporão?",
+          "resposta": "Ela pode aliviar a pressão no calcanhar ao caminhar, e muita gente sente conforto. Mas esporão e fascite são condições que precisam de diagnóstico; palmilha pronta não trata a causa. Se a dor não melhora em poucas semanas, procure um ortopedista."
+        },
+        {
+          "pergunta": "Serve em qualquer calçado ou aperta?",
+          "resposta": "Serve melhor em tênis e sapato com espaço interno. Em calçado justo, a espuma levanta o pé e pode apertar o peito do pé. Recorte no tamanho certo e teste dentro de casa antes de sair."
+        },
+        {
+          "pergunta": "Como cortar no tamanho certo?",
+          "resposta": "Tire a palmilha original do calçado, coloque sobre a nova, marque o contorno e recorte com tesoura aos poucos. Melhor sobrar um milímetro do que cortar demais."
+        },
+        {
+          "pergunta": "Pode lavar? Quanto dura?",
+          "resposta": "Espuma de palmilha se limpa com pano úmido e seca à sombra; encharcar estraga o material. Com uso diário, o amortecimento vai cedendo com os meses e é hora de trocar."
+        }
+      ]
+    },
+    "35": {
+      "tituloSeo": "Balança de bioimpedância Bluetooth vale a pena? O que ela mede de verdade",
+      "uso": "Para quem quer acompanhar o peso e a evolução do corpo no aplicativo do celular, sem anotar em caderno. O peso ela mede; gordura, massa muscular e água são estimativas calculadas por fórmula a partir da corrente fraca que passa pelos pés. Serve para ver tendência semana a semana, não para saber o percentual exato. Quem tem marca-passo ou está gestante não deve usar bioimpedância sem orientação médica.",
+      "conferir": [
+        "Confira se o aplicativo funciona no seu celular, Android ou iOS, antes de comprar",
+        "Meça sempre no mesmo horário e nas mesmas condições para comparar",
+        "Não tome o percentual de gordura como exame: é estimativa, varia com hidratação e refeição"
+      ],
+      "faq": [
+        {
+          "pergunta": "Balança de bioimpedância barata é confiável?",
+          "resposta": "Para peso, sim, dentro do esperado de uma balança doméstica. Para gordura e massa muscular, ela estima por fórmula, então o número serve como referência de tendência, não como medida clínica."
+        },
+        {
+          "pergunta": "Como medir certo?",
+          "resposta": "De manhã, depois de ir ao banheiro, antes de comer, com os pés limpos e secos e a balança em piso firme. Repetir nas mesmas condições é o que torna a comparação válida."
+        },
+        {
+          "pergunta": "Quem não deve usar?",
+          "resposta": "Quem tem marca-passo ou outro implante eletrônico e gestantes devem evitar a bioimpedância ou só usar com orientação médica, porque o aparelho emite uma corrente elétrica fraca pelo corpo."
+        },
+        {
+          "pergunta": "O aplicativo vale a pena?",
+          "resposta": "Vale pelo histórico: guardar as medições e ver a curva ao longo das semanas ajuda mais do que um número isolado. Confira as avaliações do app na loja do seu celular."
+        }
+      ]
+    },
+    "36": {
+      "tituloSeo": "Mop giratório com centrífuga inox vale a pena? O que conferir antes de comprar",
+      "uso": "Para quem quer limpar o piso sem torcer pano na mão e sem se curvar tanto. O balde com centrífuga em aço inox torce o refil de microfibra girando, e a cabeça de 360 graus alcança embaixo de móvel. Não serve para quem tem pouco espaço para guardar balde, nem dispensa trocar o refil quando ele gasta. Atenção: o anúncio tem vendedores com preços diferentes, confira o valor final na página.",
+      "conferir": [
+        "Compare o cesto: inox costuma durar mais que plástico, mas confira o que o anúncio entrega",
+        "Veja o comprimento do cabo, 1,37 m neste modelo, para não trabalhar curvado",
+        "Confirme preço, vendedor e frete na página: há opções de compra com valores diferentes"
+      ],
+      "faq": [
+        {
+          "pergunta": "Cesto inox ou plástico: qual dura mais?",
+          "resposta": "O inox aguenta melhor o uso e a umidade ao longo do tempo. O plástico é mais leve e barato, mas trinca com mais facilidade. Para uso toda semana, inox tende a compensar."
+        },
+        {
+          "pergunta": "Serve para laminado e madeira?",
+          "resposta": "Serve se o refil for bem torcido, quase seco. Piso de madeira e laminado não gostam de excesso de água, então centrifuge bem antes de passar."
+        },
+        {
+          "pergunta": "Quantos litros vão no balde?",
+          "resposta": "Use água só até cobrir o refil, sem encher até a boca: balde cheio pesa, respinga e piora a centrifugação. O volume útil é bem menor que o tamanho total do balde."
+        },
+        {
+          "pergunta": "Refil de reposição é fácil de achar?",
+          "resposta": "Refil de microfibra para mop giratório é item comum, mas confira o encaixe e o diâmetro do seu modelo antes de comprar o refil errado. Este anúncio não inclui refil extra."
+        }
+      ]
+    },
+    "37": {
+      "tituloSeo": "Cobre leito queen matelado dupla face: tamanho, tecido e se esquenta",
+      "uso": "Para deixar a cama queen arrumada durante o dia e ter uma cobertura leve à noite. O matelado de microfibra dupla face pode ser usado dos dois lados e mede 2,4 m por 2,2 m. Não esquenta como edredom: em noite fria, ele entra por cima do cobertor ou vira só peça de arrumação. Não acompanha capas de travesseiro.",
+      "conferir": [
+        "Meça a cama com o colchão: 2,4 x 2,2 m precisa sobrar dos lados e nos pés",
+        "Confira a cor na variação escolhida, esta página é a preta",
+        "Microfibra pode criar bolinha com o tempo; lave do avesso e sem amaciante em excesso"
+      ],
+      "faq": [
+        {
+          "pergunta": "Queen serve bem em cama box?",
+          "resposta": "Serve, mas a sobra depende da altura do colchão box. Some a largura da cama com duas vezes a altura do colchão e compare com os 2,2 m de largura da peça."
+        },
+        {
+          "pergunta": "Esquenta como edredom?",
+          "resposta": "Não. Cobre leito é peça leve, para meia-estação e arrumação. Para frio de verdade, precisa de cobertor ou edredom por baixo."
+        },
+        {
+          "pergunta": "Cria bolinha na lavagem?",
+          "resposta": "Microfibra pode criar bolinha com atrito e lavagem pesada. Lavar do avesso, em ciclo suave e longe de peças com zíper e velcro ajuda a conservar."
+        },
+        {
+          "pergunta": "As duas faces são diferentes mesmo?",
+          "resposta": "É dupla face e reversível: dá para virar e mudar o visual da cama. Confira nas fotos do anúncio as cores dos dois lados antes de fechar."
+        }
+      ]
+    },
+    "38": {
+      "tituloSeo": "Cortina blackout 2,00 x 1,80 corta-luz para quarto: veda a luz mesmo?",
+      "uso": "Para quarto que clareia cedo demais ou para quem dorme de dia e precisa escurecer o ambiente. O tecido grosso corta-luz ajuda muito, mas vedação total depende de medida com sobra e instalação sem fresta no topo e nas laterais. Esta variação tem 2,00 m de largura por 1,80 m de altura, é uma cortina só e não acompanha varão.",
+      "conferir": [
+        "Meça a janela e some sobra dos lados: cortina justa na medida deixa fresta de luz",
+        "Confira a cor e a medida na variação, há tamanhos maiores no mesmo anúncio",
+        "Providencie varão ou trilho, que não acompanham o produto"
+      ],
+      "faq": [
+        {
+          "pergunta": "Blackout, blecaute e corta-luz são a mesma coisa?",
+          "resposta": "Blackout e blecaute são o mesmo nome para tecido que bloqueia a luz. Corta-luz é o termo comercial mais amplo: alguns só reduzem a claridade. Tecido grosso e trama fechada escurecem mais."
+        },
+        {
+          "pergunta": "2,00 x 1,80 serve para qual janela?",
+          "resposta": "Para janela de até cerca de 1,60 m de largura, deixando sobra e franzido. Se a janela for maior, escolha uma medida acima nas variações do anúncio."
+        },
+        {
+          "pergunta": "Veda para dormir de dia?",
+          "resposta": "Ajuda bastante, mas a luz que entra pelas frestas manda no resultado. Instalar o varão mais alto e mais largo que a janela reduz o vazamento de luz."
+        },
+        {
+          "pergunta": "Acompanha varão? Como instalar sem fresta?",
+          "resposta": "Não acompanha varão nem trilho. Instale o suporte acima da janela e com sobra nas laterais, para a cortina cobrir além da abertura."
+        }
+      ]
+    },
+    "39": {
+      "tituloSeo": "Caixa térmica Termolar SUV 20L: quantas latas cabem e quanto tempo conserva?",
+      "uso": "Para praia, pesca, churrasco e viagem de carro de um dia. Nos 20 litros cabem, segundo o anúncio, 26 latas de 350 ml ou 4 garrafas PET de 1,5 litro, com espaço de sobra para o gelo, que é quem conserva. A tampa tem porta-copos e compartimento para celular. Não tem rodas e pesa 1,8 kg vazia: cheia, é item para levar no carro, não para carregar longe a pé.",
+      "conferir": [
+        "Confira a capacidade de 20 litros e compare com o seu uso: família grande pede caixa maior",
+        "Lembre que gelo ocupa espaço: a conta de latas é sem gelo ou com pouco gelo",
+        "Veja o frete no anúncio, que pode variar conforme o endereço"
+      ],
+      "faq": [
+        {
+          "pergunta": "Quantas latas cabem de verdade?",
+          "resposta": "O anúncio fala em 26 latas de 350 ml. Na prática, com gelo suficiente para conservar, conte menos latas ou use gelo em gel nas laterais."
+        },
+        {
+          "pergunta": "Quanto tempo conserva?",
+          "resposta": "Depende da quantidade de gelo, de abrir pouco a tampa e de deixar a caixa na sombra. Pré-resfriar as bebidas e encher os espaços vazios com gelo aumenta bastante a conservação."
+        },
+        {
+          "pergunta": "20L ou 32L: qual escolher?",
+          "resposta": "20L atende casal e família pequena em passeio de um dia e cabe fácil no porta-malas. 32L é para grupo maior e viagem longa, mas cheia fica pesada para carregar."
+        },
+        {
+          "pergunta": "Como fazer o gelo durar mais?",
+          "resposta": "Bebida já gelada, caixa na sombra, tampa fechada e gelo ocupando os vazios. Abrir toda hora para olhar é o que mais derrete o gelo."
+        }
+      ]
+    },
+    "40": {
+      "tituloSeo": "Parafusadeira furadeira 48V com 2 baterias é boa? O “48V” é real?",
+      "uso": "Para montar móvel, pendurar quadro, apertar parafuso e fazer furo leve em casa, sem fio e com bateria reserva para não parar no meio do serviço. O “48V” do anúncio é nome comercial de ferramenta genérica, não segue o padrão das marcas grandes: o dado que importa é o torque de 35 Nm da ficha. Para obra pesada e uso profissional diário, ela não é a ferramenta certa.",
+      "conferir": [
+        "Olhe o torque, 35 Nm, e não só o número 48V do título",
+        "Confira o que vem na maleta: bits, brocas, soquetes e as 2 baterias",
+        "Veja a garantia do vendedor e se há bateria de reposição fácil de achar"
+      ],
+      "faq": [
+        {
+          "pergunta": "O “48V” é real?",
+          "resposta": "É o nome que essas ferramentas genéricas usam, sem padrão comum com as marcas profissionais. Compare pelo torque em Nm e pelo tamanho da bateria, não pelo número do título."
+        },
+        {
+          "pergunta": "Fura parede de concreto?",
+          "resposta": "Furo leve em alvenaria e tijolo, com a broca certa, ela faz. Concreto duro e furo grande pedem furadeira de impacto de verdade, senão força a ferramenta e a broca."
+        },
+        {
+          "pergunta": "Quanto dura a bateria?",
+          "resposta": "Depende do serviço: parafusar móvel consome pouco, furar consome muito. Ter 2 baterias é justamente para trocar e continuar enquanto a outra carrega."
+        },
+        {
+          "pergunta": "Serve para uso profissional?",
+          "resposta": "Para uso doméstico e reparo ocasional, sim. Quem trabalha todo dia com montagem e obra precisa de linha profissional, com mais torque e assistência fácil."
+        }
+      ]
+    },
+    "41": {
+      "tituloSeo": "Creatina Growth monohidratada 250g é boa? Como tomar e quanto rende",
+      "uso": "Para quem treina com regularidade e quer o suplemento mais estudado para força e desempenho em esforço curto e intenso, sem sabor e sem complicação. O pote de 250 g rende cerca de 50 doses de 5 g. Não é produto milagroso nem substitui treino e comida, e quem tem problema renal ou toma medicação deve falar com profissional de saúde antes de usar.",
+      "conferir": [
+        "Confira se a variação é o pote de 250 g, há tamanhos maiores no anúncio",
+        "Compare o preço por dose, não só o preço do pote",
+        "Compre da loja oficial da marca para evitar produto falsificado"
+      ],
+      "faq": [
+        {
+          "pergunta": "Como tomar creatina?",
+          "resposta": "O uso comum é 3 a 5 g por dia, todos os dias, inclusive dia sem treino, no horário que for mais fácil lembrar. Mistura em água ou na bebida que você já toma."
+        },
+        {
+          "pergunta": "Precisa de fase de saturação?",
+          "resposta": "Não é obrigatório. A dose diária comum enche o estoque do músculo em algumas semanas, sem a fase de carga de doses altas."
+        },
+        {
+          "pergunta": "Faz mal para o rim? Incha ou engorda?",
+          "resposta": "Em pessoas saudáveis, a creatina é um dos suplementos mais estudados. Ela puxa água para dentro do músculo, o que pode subir um pouco o peso na balança sem ser gordura. Quem tem doença renal deve consultar médico antes."
+        },
+        {
+          "pergunta": "250g rende quantas doses?",
+          "resposta": "Cerca de 50 doses de 5 g, ou seja, quase dois meses de uso diário. É um bom tamanho para começar e ver se a rotina encaixa."
+        }
+      ]
+    },
+    "42": {
+      "tituloSeo": "Kit Principia Vitamina C-95 + Niacinamida: como usar e para que serve",
+      "uso": "Para quem quer cuidar de manchas, poros e textura da pele com dois ativos conhecidos: vitamina C em pó para misturar na hora e sérum de niacinamida 10%. O pó se mistura nas gotas do sérum seguindo a orientação do fabricante, sem inventar proporção. Não é tratamento de melasma nem de acne forte: cosmético ajuda na rotina, diagnóstico e tratamento são com dermatologista.",
+      "conferir": [
+        "Siga a mistura e a ordem de uso indicadas pelo fabricante, sem mudar a proporção",
+        "Comece em dias alternados se sua pele é sensível e observe ardência",
+        "De dia, protetor solar é obrigatório usando vitamina C"
+      ],
+      "faq": [
+        {
+          "pergunta": "Como mistura o pó VC-95 com a niacinamida?",
+          "resposta": "O pó é misturado nas gotas do sérum na palma da mão ou direto conforme a orientação da marca, na hora de aplicar. Não misture o pote inteiro de uma vez sem ler o rótulo."
+        },
+        {
+          "pergunta": "Serve para manchas e melasma?",
+          "resposta": "Vitamina C e niacinamida são ativos usados em rotina para manchas e uniformidade da pele, com resultado gradual. Melasma é condição que pede dermatologista, nenhum cosmético promete apagar."
+        },
+        {
+          "pergunta": "Arde ou pinica?",
+          "resposta": "Vitamina C concentrada pode pinicar no começo, principalmente em pele sensível. Se arder forte, descamar ou irritar, pause e procure orientação."
+        },
+        {
+          "pergunta": "Usa de manhã e à noite?",
+          "resposta": "Pode entrar na rotina da manhã ou da noite, conforme sua pele tolera. De manhã, sempre com protetor solar por cima."
+        }
+      ]
+    },
+    "43": {
+      "tituloSeo": "Wella Oil Reflections 30ml vale a pena? Pesa em cabelo fino e quanto rende",
+      "uso": "Para dar brilho e controlar o frizz sem enxaguar, usando poucas gotas no comprimento e nas pontas. O frasco de 30 ml é tamanho de teste e de viagem: como se usa pouco por vez, rende mais do que parece. Em cabelo fino, a mão pesada pesa: comece com poucas gotas e aumente só se precisar. É finalizador, não tratamento que reconstrói fio danificado.",
+      "conferir": [
+        "Compare o preço por ml com o frasco maior antes de decidir",
+        "Confira se o vendedor é confiável, cosmético famoso tem falsificação",
+        "Use pouco produto: óleo em excesso deixa o cabelo pesado e oleoso"
+      ],
+      "faq": [
+        {
+          "pergunta": "Pesa em cabelo fino?",
+          "resposta": "Pode pesar se exagerar na quantidade. Em cabelo fino, comece com 1 ou 2 gotas, espalhe nas mãos e aplique só do meio para as pontas, longe da raiz."
+        },
+        {
+          "pergunta": "30ml ou 100ml: qual compensa?",
+          "resposta": "O de 30 ml é para testar e levar em viagem. Quem já usa e aprovou costuma pagar menos por ml no frasco maior. Compare o preço por ml no anúncio."
+        },
+        {
+          "pergunta": "Como usar: úmido, seco ou antes da chapinha?",
+          "resposta": "Funciona dos três jeitos: no cabelo úmido como leave-in, no seco para finalizar e controlar frizz, e em pequena quantidade antes do calor, conforme a orientação do fabricante."
+        },
+        {
+          "pergunta": "Trata o cabelo ou só dá brilho?",
+          "resposta": "É finalizador: dá brilho, maciez e ajuda no frizz na hora. Cabelo danificado precisa de tratamento de verdade, óleo sozinho não reconstrói o fio."
+        }
+      ]
     }
   }
 }

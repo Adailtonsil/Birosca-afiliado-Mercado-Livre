@@ -52,6 +52,25 @@ function seoDoProduto(produto) {
 function guiaDaCategoria(categoria) {
   return (SEO.guias || []).find((g) => g.categoria === categoria) || null;
 }
+// Guia pode reunir produtos por categoria ou por lista de ids
+// (ex.: guia "Mais vendidos", com produtos de categorias diferentes).
+function produtosDoGuia(guia, disponiveis) {
+  if (guia.produtoIds && guia.produtoIds.length) {
+    return ordenarPorDesconto(
+      disponiveis.filter((p) => guia.produtoIds.includes(p.id))
+    );
+  }
+  return ordenarPorDesconto(
+    disponiveis.filter((p) => categoriaDoProduto(p) === guia.categoria)
+  );
+}
+function guiaComProduto(produto) {
+  return (
+    (SEO.guias || []).find(
+      (g) => g.produtoIds && g.produtoIds.includes(produto.id)
+    ) || null
+  );
+}
 const URL_BASE = "https://biroscaafiliado.netlify.app";
 
 // Ordem fixa das seções do catálogo.
@@ -370,6 +389,36 @@ ${relacionados
       </div>
     </section>`
       : "";
+  const guiaExtra = guiaComProduto(produto);
+  const blocoFaq =
+    seo.faq && seo.faq.length
+      ? `<section class="detail-description-box">
+      <h2>Perguntas frequentes</h2>
+      ${seo.faq
+        .map(
+          (f) =>
+            `<h3>${escaparHtml(f.pergunta)}</h3><p>${escaparHtml(f.resposta)}</p>`
+        )
+        .join("")}
+      ${
+        guiaExtra
+          ? `<p>Este produto também está no guia <a href="/guia/${guiaExtra.slug}/">${escaparHtml(guiaExtra.titulo)}</a>.</p>`
+          : ""
+      }
+    </section>`
+      : "";
+  const faqLdProduto =
+    seo.faq && seo.faq.length
+      ? jsonLd({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: seo.faq.map((f) => ({
+            "@type": "Question",
+            name: f.pergunta,
+            acceptedAnswer: { "@type": "Answer", text: f.resposta },
+          })),
+        })
+      : "";
   const avisoIndisponivel = produto.indisponivel
     ? `<section class="detail-description-box">
       <h2>Este produto saiu da vitrine</h2>
@@ -414,6 +463,7 @@ ${relacionados
   <meta name="twitter:image" content="${escaparHtml(produto.imagem)}">
 
   ${jsonLdProduto(produto, slug)}
+  ${faqLdProduto}
   ${jsonLdBreadcrumb(itensBreadcrumb)}
 
   <link rel="stylesheet" href="${URL_BASE}/estilo.css">
@@ -464,6 +514,7 @@ ${relacionados
 
     ${avisoIndisponivel}
     ${blocoUso}
+    ${blocoFaq}
     <section class="detail-description-box">
       ${produto.detalhesHtml || ""}
     </section>
@@ -680,8 +731,8 @@ function gerarHtmlCatalogo(produtos, slugsPorId) {
   const descricaoCatalogo =
     "Ofertas do Mercado Livre escolhidas para quem passou dos 45: saúde em casa, cozinha prática, conforto e cama, churrasco e pesca, carro e celular e beleza. Preços conferidos todos os dias e guia do que conferir antes de comprar.";
 
-  const guiasAtivos = (SEO.guias || []).filter((g) =>
-    disponiveis.some((p) => categoriaDoProduto(p) === g.categoria)
+  const guiasAtivos = (SEO.guias || []).filter(
+    (g) => produtosDoGuia(g, disponiveis).length > 0
   );
   const secaoGuias = guiasAtivos.length
     ? `<section class="catalog-section" id="guias-de-compra">
@@ -882,9 +933,7 @@ function main() {
 
   const urlsGuias = [];
   for (const guia of SEO.guias || []) {
-    const produtosGuia = ordenarPorDesconto(
-      disponiveis.filter((p) => categoriaDoProduto(p) === guia.categoria)
-    );
+    const produtosGuia = produtosDoGuia(guia, disponiveis);
     if (produtosGuia.length === 0) continue;
     const pastaGuia = path.join(PASTA_GUIAS, guia.slug);
     fs.mkdirSync(pastaGuia, { recursive: true });

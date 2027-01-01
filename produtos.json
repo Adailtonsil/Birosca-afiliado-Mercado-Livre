@@ -582,5 +582,209 @@
     "categoria": "Beleza e cuidado para mulher 45+",
     "comissao": 23,
     "selo": "MAIS BUSCADO · +10 mil vendidos"
+  },
+  {
+    "id": 34,
+    "nome": "Palmilha De Altissimo Conforto 4d Tênis Sapatos Ortopédica",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_812570-MLB120373308447_102026-O-palmilha-de-altissimo-conforto-4d-tnis-sapatos-ortopedica.webp",
+    "checkout": "https://meli.la/1ZXAciq",
+    "precoDe": "R$ 58,90",
+    "precoPor": "R$ 24,40",
+    "desconto": "58% OFF",
+    "frete": "Frete grátis acima de R$ 19",
+    "variacoes": {
+      "Tamanhos": [
+        "35-40",
+        "41-46"
+      ]
+    },
+    "detalhesHtml": "<h2>Descrição</h2><p>Par de palmilhas anatômicas de espuma, com suporte para arco, metatarso e calcanhar em formato de U. São recortáveis para ajustar ao calçado e o anúncio indica uso em caminhada, trabalho, esporte e dia a dia.</p><p>É item de conforto, não tratamento: palmilha pronta pode aliviar a pressão no calcanhar, mas não cura esporão nem fascite. Dor persistente pede avaliação de profissional de saúde.</p>",
+    "categoria": "Saúde e bem-estar",
+    "comissao": 18,
+    "selo": "MAIS VENDIDO · +100 mil vendidos"
+  },
+  {
+    "id": 35,
+    "nome": "Balança Digital Bioimpedância Profissional smart imc Bluetooth Corporal Aparelho Alta Capacidade aplicativo App para Android e para IOS Balança De Banheiro Academia",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_919925-MLA121812155216_122026-O.webp",
+    "checkout": "https://meli.la/2BBo1wf",
+    "precoDe": "R$ 84,90",
+    "precoPor": "R$ 26,98",
+    "desconto": "68% OFF",
+    "frete": "Frete grátis acima de R$ 19",
+    "variacoes": {
+      "Características": [
+        "Bluetooth com aplicativo Android e iOS",
+        "Até 180 kg",
+        "Memória para até 4 usuários"
+      ]
+    },
+    "detalhesHtml": "<h2>Descrição</h2><p>Balança digital de banheiro com Bluetooth e aplicativo em português para Android e iOS, plataforma de vidro temperado antiderrapante e capacidade de até 180 kg.</p><p>Além do peso, ela estima IMC, gordura corporal e visceral, massa muscular e óssea, água e metabolismo basal. Esses números são estimativa por fórmula, úteis para acompanhar tendência, não medida exata nem exame médico.</p>",
+    "categoria": "Saúde e bem-estar",
+    "comissao": 17,
+    "selo": "MAIS VENDIDO · +100 mil vendidos"
+  },
+  {
+    "id": 36,
+    "nome": "Mop Giratório Pro Com Centrífuga Em Aço Inox Preto",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_733278-MLA99450751562_112025-O.webp",
+    "checkout": "https://meli.la/2AvXRnb",
+    "precoDe": null,
+    "precoPor": "R$ 68,90",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis acima de R$ 19",
+    "variacoes": {
+      "Cor": [
+        "Preto"
+      ]
+    },
+    "detalhesHtml": "<h2>Descrição</h2><p>Mop giratório com balde e centrífuga em aço inox, pano de microfibra lavável, cabeça com rotação de 360 graus e cabo regulável de alumínio com 1,37 m.</p><p>Atenção ao preço: o anúncio tem vendedores diferentes. O valor que aparece primeiro na página é R$ 68,90; em outras opções de compra pode haver preço menor, confira vendedor, frete e prazo antes de fechar. Não acompanha refil de reposição.</p>",
+    "categoria": "Casa e cozinha prática",
+    "comissao": 16,
+    "selo": "MAIS VENDIDO · +50 mil vendidos"
+  },
+  {
+    "id": 37,
+    "nome": "Cobre Leito Queen Matelado Dupla Face de Microfibra Preto",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_870088-MLA110431610559_042026-O.webp",
+    "checkout": "https://meli.la/1aUUxLY",
+    "precoDe": "R$ 78,90",
+    "precoPor": "R$ 45,90",
+    "desconto": "41% OFF",
+    "frete": "Frete grátis acima de R$ 19",
+    "variacoes": {
+      "Cor": [
+        "Preto"
+      ],
+      "Medida": [
+        "2,4 m x 2,2 m (queen)"
+      ]
+    },
+    "detalhesHtml": "<h2>Descrição</h2><p>Cobre leito queen matelado de microfibra, dupla face e reversível, medindo 2,4 m por 2,2 m. Serve para arrumar a cama e como cobertura leve, não substitui edredom em noite fria.</p><p>Não acompanha capas de travesseiro. Meça sua cama box antes: a sobra nas laterais depende da altura do colchão.</p>",
+    "categoria": "Conforto e cama",
+    "comissao": 12,
+    "selo": "MAIS BUSCADO · +50 mil vendidos"
+  },
+  {
+    "id": 38,
+    "nome": "Cortina 2,00 x 1,80 Blackout Corta Luz Em Tecido Grosso Casa Laura Enxovais Cor Gelo",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_894305-MLA99953148985_112025-O.webp",
+    "checkout": "https://meli.la/2zB4zu2",
+    "precoDe": "R$ 78,90",
+    "precoPor": "R$ 59,90",
+    "desconto": "24% OFF",
+    "frete": "Frete grátis acima de R$ 19",
+    "variacoes": {
+      "Cor": [
+        "Gelo"
+      ],
+      "Largura x Altura": [
+        "2,00 x 1,80 m"
+      ]
+    },
+    "detalhesHtml": "<h2>Descrição</h2><p>Cortina blackout corta-luz de tecido grosso em poliéster, 2,00 m de largura por 1,80 m de altura nesta variação, cor gelo. É uma cortina por unidade e não acompanha trilho nem varão.</p><p>Para escurecer de verdade, o segredo é medida e instalação sem fresta nas laterais e no topo. Confira a largura da janela com sobra antes de escolher.</p>",
+    "categoria": "Conforto e cama",
+    "comissao": 12,
+    "selo": "MAIS VENDIDO · +500 mil vendidos"
+  },
+  {
+    "id": 39,
+    "nome": "Caixa Térmica Praia Campo Cooler Termolar Suv 20 Litros",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_778013-MLA108920777750_032026-O.webp",
+    "checkout": "https://meli.la/18Bxa5u",
+    "precoDe": "R$ 149,90",
+    "precoPor": "R$ 69,99",
+    "desconto": "53% OFF",
+    "frete": "Confira o frete no anúncio",
+    "variacoes": {
+      "Cor": [
+        "Azul-marinho"
+      ],
+      "Capacidade": [
+        "20 litros"
+      ]
+    },
+    "detalhesHtml": "<h2>Descrição</h2><p>Caixa térmica Termolar SUV de 20 litros para praia, campo e viagem. Segundo o anúncio, cabem 26 latas de 350 ml, 20 latas de 473 ml, 4 garrafas PET de 1,5 litro ou 2 de 2 litros.</p><p>Tem tampa com porta-trecos, porta-copos e espaço para celular, alça reforçada e pesa 1,8 kg. Não tem rodas: é para carregar na mão ou no carro.</p>",
+    "categoria": "Churrasco, pesca e ferramentas",
+    "comissao": 16,
+    "selo": "MAIS VENDIDO · +50 mil vendidos"
+  },
+  {
+    "id": 40,
+    "nome": "Parafusadeira Furadeira 48v Profissional 2 Baterias Sem Fio",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_951617-MLB110943565198_052026-O-parafusadeira-furadeira-48v-profissional-2-baterias-sem-fio.webp",
+    "checkout": "https://meli.la/1pgf1iR",
+    "precoDe": "R$ 299,90",
+    "precoPor": "R$ 129,99",
+    "desconto": "56% OFF",
+    "frete": "Frete grátis acima de R$ 19",
+    "variacoes": {
+      "Características": [
+        "2 baterias Li-ion",
+        "Maleta e acessórios",
+        "Bivolt 127/220V"
+      ]
+    },
+    "detalhesHtml": "<h2>Descrição</h2><p>Parafusadeira e furadeira sem fio anunciada como 48V, com 2 baterias, carregador, maleta, bits, brocas e soquetes. A ficha traz torque máximo de 35 Nm, rotação de 650 a 1.400 rpm, mandril de 10 mm e luz LED.</p><p>O número 48V de ferramenta genérica não segue o padrão das marcas grandes: olhe o torque e o uso real. Para montar móvel, pendurar quadro e reparo doméstico ela se propõe bem; uso profissional pesado pede ferramenta de linha profissional.</p>",
+    "categoria": "Churrasco, pesca e ferramentas",
+    "comissao": 17,
+    "selo": "MAIS VENDIDO · +50 mil vendidos"
+  },
+  {
+    "id": 41,
+    "nome": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_662415-MLA97812910758_112025-O.webp",
+    "checkout": "https://meli.la/2NAM6Fn",
+    "precoDe": "R$ 64,90",
+    "precoPor": "R$ 37,90",
+    "desconto": "41% OFF",
+    "frete": "Frete grátis acima de R$ 19",
+    "variacoes": {
+      "Peso": [
+        "250 g"
+      ]
+    },
+    "detalhesHtml": "<h2>Descrição</h2><p>Creatina monohidratada 100% pura em pó, pote de 250 g, sem sabor, sem glúten e sem lactose, da loja oficial Growth Supplements. O anúncio indica 50 porções por pote, ou seja, cerca de 50 doses de 5 g.</p><p>É suplemento alimentar, não medicamento, e não faz milagre sozinho: o uso comum é 3 a 5 g por dia, todos os dias, junto da rotina de treino e alimentação. Quem tem problema renal ou usa medicação deve falar com profissional de saúde antes.</p>",
+    "categoria": "Saúde e bem-estar",
+    "comissao": 16,
+    "selo": "MAIS VENDIDO · +1 milhão vendidos"
+  },
+  {
+    "id": 42,
+    "nome": "Principia Kit Vitamina C-95 + Sérum Niacinamida",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_886911-MLA101782945037_122025-O.webp",
+    "checkout": "https://meli.la/1dWQ2HN",
+    "precoDe": "R$ 133,00",
+    "precoPor": "R$ 110,39",
+    "desconto": "17% OFF",
+    "frete": "Frete grátis acima de R$ 19",
+    "variacoes": {
+      "Quantidade": [
+        "2 produtos"
+      ]
+    },
+    "detalhesHtml": "<h2>Descrição</h2><p>Kit Principia com Vitamina C-95 em pó (95% de vitamina C pura e 5% de ácido ferúlico) e sérum de niacinamida 10%. O pó é misturado nas gotas do sérum na hora de usar, conforme a orientação do fabricante.</p><p>O anúncio indica para manchas, acne, poros e maciez, para todo tipo de pele, dia e noite. Cosmético não é tratamento de melasma: mancha que muda ou não melhora pede dermatologista, e protetor solar de dia é indispensável.</p>",
+    "categoria": "Beleza e cuidado para mulher 45+",
+    "comissao": 16,
+    "selo": "MAIS BUSCADO · +100 mil vendidos"
+  },
+  {
+    "id": 43,
+    "nome": "Óleo Capilar wella Oil Reflect 30ml",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_690433-MLA116380162305_082026-O.webp",
+    "checkout": "https://meli.la/2NL93s8",
+    "precoDe": null,
+    "precoPor": "R$ 30,00",
+    "desconto": "Desconto expirou",
+    "frete": "Frete grátis acima de R$ 19",
+    "variacoes": {
+      "Volume": [
+        "30 ml"
+      ]
+    },
+    "detalhesHtml": "<h2>Descrição</h2><p>Óleo capilar Wella Oil Reflections de 30 ml, com pump e sem enxágue, com óleo de abacate e macadâmia e vitamina E segundo o anúncio. Pode ser usado como finalizador, leave-in, pré-shampoo ou tratamento noturno.</p><p>O frasco de 30 ml é tamanho de teste e de viagem: rende bem porque se usa pouco por vez, mas quem já conhece o produto costuma comparar o preço por ml com o frasco maior antes de decidir.</p>",
+    "categoria": "Beleza e cuidado para mulher 45+",
+    "comissao": 16,
+    "selo": "MAIS VENDIDO · +50 mil vendidos"
   }
 ]
