@@ -1,0 +1,186 @@
+/* Chat de pedidos — "Fala o produto e eu procuro o menor preco".
+   Widget autocontido (CSS proprio), injetado em todas as paginas.
+   Nao mexe no menu mobile aprovado (fica no topo; o chat e no canto inferior). */
+(function () {
+  "use strict";
+  var CHAVE = "birosca-pedido-chat";
+  var css = [
+    "#bp-botao{position:fixed;right:16px;bottom:16px;z-index:9998;background:#ffe600;color:#1a1a1a;border:2px solid #1a1a1a;border-radius:999px;padding:12px 18px;font:700 15px/1.2 Arial,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}",
+    "#bp-caixa{position:fixed;right:16px;bottom:76px;z-index:9999;width:min(360px,calc(100vw - 24px));max-height:min(560px,calc(100dvh - 96px));display:none;flex-direction:column;background:#fff;color:#1a1a1a;border:1px solid #ddd;border-radius:16px;box-shadow:0 10px 34px rgba(0,0,0,.3);font:400 15px/1.45 Arial,sans-serif;overflow:hidden}",
+    "#bp-caixa.aberta{display:flex}",
+    "#bp-topo{background:#ffe600;padding:12px 14px;font-weight:700;display:flex;justify-content:space-between;align-items:center}",
+    "#bp-fechar{background:none;border:0;font-size:20px;cursor:pointer;line-height:1}",
+    "#bp-mensagens{padding:12px;overflow-y:auto;display:flex;flex-direction:column;gap:8px}",
+    ".bp-msg{padding:9px 12px;border-radius:14px;max-width:88%}",
+    ".bp-delas{background:#f1f1f1;align-self:flex-start;border-bottom-left-radius:4px}",
+    ".bp-minha{background:#d9f2c2;align-self:flex-end;border-bottom-right-radius:4px}",
+    ".bp-msg a.bp-comprar{display:inline-block;margin-top:8px;background:#3483fa;color:#fff;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:8px}",
+    "#bp-form{border-top:1px solid #eee;padding:10px;display:flex;flex-direction:column;gap:8px}",
+    "#bp-form input{padding:11px;border:1px solid #ccc;border-radius:10px;font-size:16px;width:100%;box-sizing:border-box}",
+    "#bp-enviar{background:#1a1a1a;color:#ffe600;border:0;border-radius:10px;padding:12px;font-weight:700;font-size:15px;cursor:pointer}",
+    "#bp-enviar:disabled{opacity:.5}",
+    ".bp-aviso{font-size:12px;color:#555;margin:0}",
+    "@media(max-width:560px){#bp-caixa{right:8px;left:8px;width:auto;bottom:70px;max-height:calc(100dvh - 86px)}}"
+  ].join("\n");
+  var estilo = document.createElement("style");
+  estilo.textContent = css;
+  document.head.appendChild(estilo);
+
+  var botao = document.createElement("button");
+  botao.id = "bp-botao";
+  botao.type = "button";
+  botao.textContent = "💬 Fala o produto e eu procuro o menor preço";
+  var caixa = document.createElement("div");
+  caixa.id = "bp-caixa";
+  caixa.innerHTML =
+    '<div id="bp-topo"><span>Procurar produto pra você</span>' +
+    '<button id="bp-fechar" type="button" aria-label="Fechar">×</button></div>' +
+    '<div id="bp-mensagens"></div>' +
+    '<form id="bp-form">' +
+    '<input id="bp-produto" maxlength="120" autocomplete="off" ' +
+    'placeholder="Qual produto você quer? Ex.: joelheira articulada">' +
+    '<input id="bp-contato" maxlength="80" autocomplete="off" ' +
+    'placeholder="Seu WhatsApp ou e-mail (opcional, pra avisar da resposta)">' +
+    '<button id="bp-enviar" type="submit">Pedir pra procurar</button>' +
+    '<p class="bp-aviso">#publi · Página de afiliado: posso ganhar comissão ' +
+    "nas compras pelos links, sem custo extra pra você. O contato é opcional e " +
+    "usado só pra avisar quando a resposta chegar.</p></form>";
+  document.body.appendChild(botao);
+  document.body.appendChild(caixa);
+
+  var mensagens = caixa.querySelector("#bp-mensagens");
+  var form = caixa.querySelector("#bp-form");
+  var campoProduto = caixa.querySelector("#bp-produto");
+  var campoContato = caixa.querySelector("#bp-contato");
+  var botaoEnviar = caixa.querySelector("#bp-enviar");
+  var timer = null;
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function msg(html, minha) {
+    var d = document.createElement("div");
+    d.className = "bp-msg " + (minha ? "bp-minha" : "bp-delas");
+    d.innerHTML = html;
+    mensagens.appendChild(d);
+    mensagens.scrollTop = mensagens.scrollHeight;
+    return d;
+  }
+  function saudacao() {
+    msg("Oi! Fala o produto que você quer que eu procuro em todo o Mercado " +
+      "Livre o menor preço, de preferência com frete grátis, e te mando o link aqui. " +
+      "Atendimento das 8h às 22h.");
+  }
+  function mensagemAutomatica() {
+    var hora = new Date().getHours();
+    var fora = hora < 8 || hora >= 22;
+    msg("Recebido! A busca pode demorar alguns minutos, porque vamos procurar " +
+      "em todo o Mercado Livre o menor preço com frete grátis pra você." +
+      (fora
+        ? " Agora estamos fora do horário de atendimento (8h às 22h), então a " +
+          "resposta chega na próxima rodada — ela fica guardada aqui nesta caixa."
+        : " Pode deixar esta caixa aberta ou voltar depois: a resposta fica " +
+          "guardada aqui por 7 dias."));
+  }
+  function mostrarResposta(r) {
+    var html = "";
+    if (r.texto) html += esc(r.texto) + "<br>";
+    if (r.produto) html += "<strong>" + esc(r.produto) + "</strong><br>";
+    if (r.preco != null) {
+      html += "Preço: <strong>R$ " + Number(r.preco).toFixed(2).replace(".", ",") + "</strong>";
+      if (r.precoAntes && r.descontoPct)
+        html += " (antes R$ " + Number(r.precoAntes).toFixed(2).replace(".", ",") +
+          ", " + r.descontoPct + "% mais barato)";
+      html += "<br>";
+    }
+    if (r.frete) html += esc(r.frete) + "<br>";
+    if (r.link)
+      html += '<a class="bp-comprar" target="_blank" rel="nofollow sponsored noopener" href="' +
+        esc(r.link) + '">Ver no Mercado Livre</a>';
+    if (r.conferidoEm) {
+      var d = new Date(r.conferidoEm);
+      html += '<br><span class="bp-aviso">Preço conferido às ' +
+        d.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }) +
+        ", pode mudar.</span>";
+    }
+    msg(html || "Achei uma oferta pra você.");
+  }
+  function consultar(id) {
+    fetch("/.netlify/functions/pedido?id=" + encodeURIComponent(id))
+      .then(function (r) { return r.json(); })
+      .then(function (p) {
+        if (p && p.status === "respondido" && p.resposta) {
+          if (timer) { clearInterval(timer); timer = null; }
+          if (!caixa.dataset.respondido) {
+            caixa.dataset.respondido = "1";
+            mostrarResposta(p.resposta);
+          }
+        }
+      })
+      .catch(function () {});
+  }
+  function acompanhar(id) {
+    consultar(id);
+    if (timer) clearInterval(timer);
+    timer = setInterval(function () { consultar(id); }, 20000);
+  }
+  function restaurar() {
+    try {
+      var salvo = JSON.parse(localStorage.getItem(CHAVE) || "null");
+      if (salvo && salvo.id && Date.now() - salvo.quando < 7 * 24 * 3600 * 1000) {
+        msg(esc(salvo.produto), true);
+        mensagemAutomatica();
+        acompanhar(salvo.id);
+        return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  var iniciou = false;
+  botao.addEventListener("click", function () {
+    caixa.classList.toggle("aberta");
+    if (caixa.classList.contains("aberta") && !iniciou) {
+      iniciou = true;
+      if (!restaurar()) saudacao();
+    }
+  });
+  caixa.querySelector("#bp-fechar").addEventListener("click", function () {
+    caixa.classList.remove("aberta");
+  });
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var produto = campoProduto.value.trim();
+    if (produto.length < 3) { campoProduto.focus(); return; }
+    botaoEnviar.disabled = true;
+    fetch("/.netlify/functions/pedido", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ produto: produto, contato: campoContato.value.trim() })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        botaoEnviar.disabled = false;
+        if (!res.ok) {
+          msg(esc(res.j.erro || "Não consegui registrar agora, tenta de novo daqui a pouco."));
+          return;
+        }
+        msg(esc(produto), true);
+        mensagemAutomatica();
+        try {
+          localStorage.setItem(CHAVE, JSON.stringify(
+            { id: res.j.id, produto: produto, quando: Date.now() }));
+        } catch (e) {}
+        campoProduto.value = "";
+        delete caixa.dataset.respondido;
+        acompanhar(res.j.id);
+      })
+      .catch(function () {
+        botaoEnviar.disabled = false;
+        msg("Não consegui registrar agora, confere a internet e tenta de novo.");
+      });
+  });
+})();

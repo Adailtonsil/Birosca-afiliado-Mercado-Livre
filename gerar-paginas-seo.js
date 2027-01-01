@@ -526,6 +526,7 @@ ${relacionados
     <p><strong>AVISO:</strong> Este site participa de programas de afiliados. Ao clicar nos links, você será redirecionado para plataformas parceiras, onde a compra é realizada. Podemos receber comissão sem custo adicional para você.</p>
   </footer>
   ${SCRIPT_MENU_MOBILE}
+<script src="/chat-pedidos.js" defer></script>
 </body>
 
 </html>
@@ -692,6 +693,7 @@ ${gerarSecao(
     <p><strong>AVISO:</strong> Este site participa de programas de afiliados. Ao clicar nos links, você será redirecionado para plataformas parceiras, onde a compra é realizada. Podemos receber comissão sem custo adicional para você.</p>
   </footer>
   ${SCRIPT_MENU_MOBILE}
+<script src="/chat-pedidos.js" defer></script>
 </body>
 </html>
 `;
@@ -864,6 +866,7 @@ ${secaoIntroFaq}
     <p><strong>PRIVACIDADE:</strong> Este site não coleta dados pessoais diretamente. Eventuais dados podem ser coletados automaticamente por serviços de hospedagem ou navegação padrão.</p>
   </footer>
   ${SCRIPT_MENU_MOBILE}
+<script src="/chat-pedidos.js" defer></script>
 </body>
 
 </html>
