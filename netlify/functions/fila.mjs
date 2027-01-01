@@ -33,19 +33,24 @@ function autenticado(req, corpoTexto) {
   }
 }
 
-// Aviso por e-mail para quem deixou e-mail no chat. So envia se o provedor
-// transacional estiver configurado nas variaveis de ambiente do Netlify
-// (RESEND_API_KEY e AVISO_EMAIL_FROM); nenhuma credencial vai no repo.
-// Sem configuracao, marca "pendente-configuracao" e nao finge envio.
+// Aviso por e-mail para quem deixou e-mail no chat, via Brevo (API
+// transacional). So envia se estiver configurado nas variaveis de ambiente
+// do Netlify (BREVO_API_KEY e AVISO_EMAIL_FROM, remetente verificado no
+// Brevo); nenhuma credencial vai no repo. Sem configuracao, marca
+// "pendente-configuracao" e nao finge envio.
 async function avisarPorEmail(pedido) {
   const contato = String(pedido.contato || "");
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contato)) return null;
   if (pedido.avisoEmail && pedido.avisoEmail.status === "enviado")
     return pedido.avisoEmail; // nunca duplicar
-  const chave = process.env.RESEND_API_KEY;
-  const remetente = process.env.AVISO_EMAIL_FROM;
-  if (!chave || !remetente)
+  const chave = process.env.BREVO_API_KEY;
+  const remetenteBruto = String(process.env.AVISO_EMAIL_FROM || "").trim();
+  // AVISO_EMAIL_FROM pode ser "email@dominio" ou "Nome <email@dominio>".
+  const m = remetenteBruto.match(/^(?:([^<]+?)\s*)?<([^@\s<>]+@[^@\s<>]+)>$/) ||
+    remetenteBruto.match(/^()([^@\s<>]+@[^@\s<>]+)$/);
+  if (!chave || !m)
     return { status: "pendente-configuracao", em: new Date().toISOString() };
+  const remetente = { email: m[2], name: (m[1] || "Birosca Afiliado").trim() };
   const r = pedido.resposta || {};
   const preco = r.preco != null
     ? "R$ " + Number(r.preco).toFixed(2).replace(".", ",") : "";
@@ -65,17 +70,18 @@ async function avisarPorEmail(pedido) {
     "Você deixou este e-mail só para receber este aviso; ele não será usado para outra coisa.",
   ].filter(Boolean).join("\n");
   try {
-    const resp = await fetch("https://api.resend.com/emails", {
+    const resp = await fetch("https://api.brevo.com/v3/smtp/email", {
       method: "POST",
       headers: {
-        authorization: "Bearer " + chave,
+        "api-key": chave,
+        accept: "application/json",
         "content-type": "application/json",
       },
       body: JSON.stringify({
-        from: remetente,
-        to: [contato],
+        sender: remetente,
+        to: [{ email: contato }],
         subject: "Achei a oferta que você pediu: " + (r.produto || pedido.produto),
-        text: texto,
+        textContent: texto,
       }),
     });
     if (!resp.ok) throw new Error("provedor respondeu " + resp.status);
