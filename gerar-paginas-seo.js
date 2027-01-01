@@ -446,7 +446,7 @@ ${relacionados
   <title>${escaparHtml(tituloPagina)}</title>
   <meta name="description" content="${escaparHtml(descricaoCurta)}">
   <link rel="canonical" href="${urlCanonica}">
-  <link rel="icon" type="image/png" href="${URL_BASE}/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="${URL_BASE}/favicon.svg">
 
   <meta property="og:type" content="product">
   <meta property="og:site_name" content="Birosca Afiliado">
@@ -636,7 +636,7 @@ function gerarHtmlGuia(guia, produtos, slugsPorId) {
   <title>${escaparHtml(guia.titulo)} | Birosca Afiliado</title>
   <meta name="description" content="${escaparHtml(guia.descricao)}">
   <link rel="canonical" href="${urlCanonica}">
-  <link rel="icon" type="image/png" href="${URL_BASE}/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="${URL_BASE}/favicon.svg">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Birosca Afiliado">
   <meta property="og:title" content="${escaparHtml(guia.titulo)}">
@@ -815,7 +815,7 @@ function gerarHtmlCatalogo(produtos, slugsPorId) {
   <title>Ofertas do Mercado Livre para depois dos 45 | Birosca Afiliado</title>
   <meta name="description" content="${escaparHtml(descricaoCatalogo)}">
   <link rel="canonical" href="${URL_BASE}/">
-  <link rel="icon" type="image/png" href="${URL_BASE}/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="${URL_BASE}/favicon.svg">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ofertas do Mercado Livre para depois dos 45 | Birosca Afiliado">

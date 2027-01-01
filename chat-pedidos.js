@@ -7,7 +7,12 @@
   // Chave publica VAPID (a privada fica fora do repo, com a Muse).
   var VAPID_PUBLICA = "BDFdwB56Aog7daY0ONbXODrOVjZ5XKGSPc7TM1NuabKm36ZxMq505qxWMFBJEIMpVv5_f7q9ZsYArvSnAnknqnQ";
   var css = [
-    "#bp-botao{position:fixed;right:16px;bottom:16px;z-index:9998;background:#ffe600;color:#1a1a1a;border:2px solid #1a1a1a;border-radius:999px;padding:12px 18px;font:700 15px/1.2 Arial,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}",
+    "#bp-botao{position:fixed;right:16px;bottom:16px;z-index:9998;background:#ffe600;color:#1a1a1a;border:2px solid #1a1a1a;border-radius:999px;padding:12px 18px;font:700 15px/1.2 Arial,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;transform-origin:bottom right;animation:bp-entra .9s cubic-bezier(.28,1.6,.4,1) .4s both,bp-pulsa 1.6s ease-out 1.6s infinite,bp-balanca 5s ease-in-out 2s infinite}",
+    "#bp-botao.bp-visto{animation:none}",
+    "@keyframes bp-entra{0%{transform:translateY(90px) scale(.6);opacity:0}60%{transform:translateY(-12px) scale(1.06);opacity:1}80%{transform:translateY(4px) scale(.98)}100%{transform:translateY(0) scale(1);opacity:1}}",
+    "@keyframes bp-pulsa{0%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 0 rgba(255,214,0,.75)}70%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 18px rgba(255,214,0,0)}100%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 0 rgba(255,214,0,0)}}",
+    "@keyframes bp-balanca{0%,86%,100%{rotate:0deg}89%{rotate:-2.5deg}92%{rotate:2.5deg}95%{rotate:-1.5deg}98%{rotate:1deg}}",
+    "@media(prefers-reduced-motion:reduce){#bp-botao{animation:none}}",
     "#bp-caixa{position:fixed;right:16px;bottom:76px;z-index:9999;width:min(360px,calc(100vw - 24px));max-height:min(560px,calc(100dvh - 96px));display:none;flex-direction:column;background:#fff;color:#1a1a1a;border:1px solid #ddd;border-radius:16px;box-shadow:0 10px 34px rgba(0,0,0,.3);font:400 15px/1.45 Arial,sans-serif;overflow:hidden}",
     "#bp-caixa.aberta{display:flex}",
     "#bp-topo{background:#ffe600;padding:12px 14px;font-weight:700;display:flex;justify-content:space-between;align-items:center}",
@@ -27,6 +32,16 @@
   var estilo = document.createElement("style");
   estilo.textContent = css;
   document.head.appendChild(estilo);
+
+  // Favicon sacolinha de compras (favicon.svg na raiz do site).
+  var icone = document.querySelector('link[rel="icon"]');
+  if (!icone) {
+    icone = document.createElement("link");
+    icone.rel = "icon";
+    document.head.appendChild(icone);
+  }
+  icone.type = "image/svg+xml";
+  icone.href = "/favicon.svg";
 
   var botao = document.createElement("button");
   botao.id = "bp-botao";
@@ -187,6 +202,7 @@
 
   var iniciou = false;
   function abrirCaixa() {
+    botao.classList.add("bp-visto"); // ja percebeu: para a animacao chamativa
     caixa.classList.add("aberta");
     if (!iniciou) {
       iniciou = true;
