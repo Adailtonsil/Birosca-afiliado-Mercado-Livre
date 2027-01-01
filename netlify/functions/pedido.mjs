@@ -37,6 +37,30 @@ export default async (req, context) => {
     return json({ erro: "json invalido" }, 400);
   }
 
+  const validarPush = (p) =>
+    p && typeof p.endpoint === "string" && p.endpoint.startsWith("https://") &&
+    p.endpoint.length < 600 && p.keys &&
+    typeof p.keys.p256dh === "string" && p.keys.p256dh.length < 200 &&
+    typeof p.keys.auth === "string" && p.keys.auth.length < 100
+      ? { endpoint: p.endpoint, keys: { p256dh: p.keys.p256dh, auth: p.keys.auth } }
+      : null;
+
+  // Anexar assinatura push a um pedido ja criado (botao de aviso aparece
+  // depois do pedido; a pessoa autoriza e a assinatura entra no pedido).
+  if (corpo.acao === "push") {
+    const id = String(corpo.id || "");
+    if (!/^[a-f0-9-]{36}$/.test(id)) return json({ erro: "id invalido" }, 400);
+    const pushAnexado = validarPush(corpo.push);
+    if (!pushAnexado) return json({ erro: "assinatura invalida" }, 400);
+    const existente = await store.get(id, { type: "json" });
+    if (!existente) return json({ erro: "pedido nao encontrado" }, 404);
+    if (existente.status !== "encerrado") {
+      existente.push = pushAnexado;
+      await store.setJSON(id, existente);
+    }
+    return json({ ok: true, id });
+  }
+
   const produto = String(corpo.produto || "").trim().slice(0, 120);
   const contato = String(corpo.contato || "").trim().slice(0, 80);
   if (produto.length < 3) return json({ erro: "fala o nome do produto" }, 400);
@@ -45,16 +69,7 @@ export default async (req, context) => {
 
   // Assinatura Web Push opcional (notificacao na tela quando a oferta ficar
   // pronta). Validada por formato; nunca devolvida na rota publica.
-  let push = null;
-  const p = corpo.push;
-  if (
-    p && typeof p.endpoint === "string" && p.endpoint.startsWith("https://") &&
-    p.endpoint.length < 600 && p.keys &&
-    typeof p.keys.p256dh === "string" && p.keys.p256dh.length < 200 &&
-    typeof p.keys.auth === "string" && p.keys.auth.length < 100
-  ) {
-    push = { endpoint: p.endpoint, keys: { p256dh: p.keys.p256dh, auth: p.keys.auth } };
-  }
+  const push = validarPush(corpo.push);
 
   // Anti-spam: no maximo 3 pedidos por hora por IP.
   const ip = context.ip || req.headers.get("x-nf-client-connection-ip") || "sem-ip";

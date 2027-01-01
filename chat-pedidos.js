@@ -8,7 +8,7 @@
   var VAPID_PUBLICA = "BDFdwB56Aog7daY0ONbXODrOVjZ5XKGSPc7TM1NuabKm36ZxMq505qxWMFBJEIMpVv5_f7q9ZsYArvSnAnknqnQ";
   var css = [
     ":root{color-scheme:only light}",
-    "#bp-botao{position:fixed;right:16px;bottom:16px;z-index:9998;background:#ffe600;color:#1a1a1a;border:2px solid #1a1a1a;border-radius:999px;padding:12px 18px;font:700 15px/1.2 Arial,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;transform-origin:bottom right;animation:bp-entra .9s cubic-bezier(.28,1.6,.4,1) .4s both,bp-pulsa 1.6s ease-out 1.6s infinite,bp-balanca 5s ease-in-out 2s infinite}",
+    "#bp-botao{position:fixed;right:16px;bottom:16px;z-index:9998;background:#ffe600;color:#1a1a1a;border:2px solid #1a1a1a;border-radius:999px;padding:14px 20px;font:700 17px/1.2 Arial,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;transform-origin:bottom right;animation:bp-entra .9s cubic-bezier(.28,1.6,.4,1) .4s both,bp-pulsa 1.6s ease-out 1.6s infinite,bp-balanca 5s ease-in-out 2s infinite}",
     "#bp-botao.bp-visto{animation:none}",
     "@keyframes bp-entra{0%{transform:translateY(90px) scale(.6);opacity:0}60%{transform:translateY(-12px) scale(1.06);opacity:1}80%{transform:translateY(4px) scale(.98)}100%{transform:translateY(0) scale(1);opacity:1}}",
     "@keyframes bp-pulsa{0%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 0 rgba(255,214,0,.75)}70%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 18px rgba(255,214,0,0)}100%{box-shadow:0 4px 14px rgba(0,0,0,.25),0 0 0 0 rgba(255,214,0,0)}}",
@@ -20,16 +20,18 @@
     "#bp-caixa.aberta{display:flex}",
     "#bp-topo{background:#ffe600;padding:12px 14px;font-weight:700;display:flex;justify-content:space-between;align-items:center}",
     "#bp-fechar{background:none;border:0;font-size:20px;cursor:pointer;line-height:1}",
-    "#bp-mensagens{padding:12px;overflow-y:auto;display:flex;flex-direction:column;gap:8px}",
+    "#bp-mensagens{padding:12px;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:8px}",
     ".bp-msg{padding:9px 12px;border-radius:14px;max-width:88%}",
     ".bp-delas{background:#f1f1f1;align-self:flex-start;border-bottom-left-radius:4px}",
     ".bp-minha{background:#d9f2c2;align-self:flex-end;border-bottom-right-radius:4px}",
     ".bp-msg a.bp-comprar{display:inline-block;margin-top:8px;background:#3483fa;color:#fff;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:8px}",
     "#bp-form{border-top:1px solid #eee;padding:10px;display:flex;flex-direction:column;gap:8px}",
     "#bp-form input{padding:11px;border:1px solid #ccc;border-radius:10px;font-size:16px;width:100%;box-sizing:border-box}",
-    "#bp-enviar{background:#1a1a1a;color:#ffe600;border:0;border-radius:10px;padding:12px;font-weight:700;font-size:15px;cursor:pointer}",
-    "#bp-push{background:#fff;color:#1a1a1a;border:2px solid #1a1a1a;border-radius:10px;padding:10px;font-weight:700;font-size:14px;cursor:pointer}",
-    "#bp-push.ativo{background:#d9f2c2;border-color:#1f8f4e}",
+    "#bp-enviar{background:#1a1a1a;color:#ffe600;border:0;border-radius:10px;padding:13px;font-weight:700;font-size:16px;cursor:pointer}",
+    "#bp-push{display:none;background:#fff;color:#1a1a1a;border:2px solid #1a1a1a;border-radius:10px;padding:12px;font-weight:700;font-size:16px;cursor:pointer}",
+    "#bp-push.visivel{display:block;animation:bp-pisca 1s ease-in-out infinite}",
+    "@keyframes bp-pisca{0%,100%{background:#fff;transform:scale(1)}50%{background:#ffe600;transform:scale(1.03)}}",
+    "#bp-push.ativo{background:#d9f2c2;border-color:#1f8f4e;animation:none}",
     "#bp-enviar:disabled{opacity:.5}",
     ".bp-aviso{font-size:12px;color:#555;margin:0}",
     "@media(max-width:560px){#bp-caixa{right:8px;left:8px;width:auto;bottom:70px;max-height:calc(100dvh - 86px)}#bp-botao{right:8px;left:8px;bottom:10px;text-align:center}}"
@@ -90,6 +92,7 @@
   var botaoEnviar = caixa.querySelector("#bp-enviar");
   var botaoPush = caixa.querySelector("#bp-push");
   var assinaturaPush = null;
+  var pedidoAtualId = null;
   var timer = null;
 
   function esc(s) {
@@ -171,8 +174,10 @@
     try {
       var salvo = JSON.parse(localStorage.getItem(CHAVE) || "null");
       if (salvo && salvo.id && Date.now() - salvo.quando < 7 * 24 * 3600 * 1000) {
+        pedidoAtualId = salvo.id;
         msg(esc(salvo.produto), true);
         mensagemAutomatica(salvo.temEmail);
+        mostrarBotaoPush();
         acompanhar(salvo.id);
         return true;
       }
@@ -230,6 +235,9 @@
     botao.classList.add("bp-visto"); // ja percebeu: para a animacao chamativa
     caixa.classList.add("aberta");
     fundo.classList.add("aberta"); // preto semitransparente atras, destaca o chat
+    // Pausa a pagina atras: mexer no chat nao rola o conteudo embaixo.
+    document.documentElement.style.overflow = "hidden";
+    document.body.style.overflow = "hidden";
     if (!iniciou) {
       iniciou = true;
       if (!restaurar()) saudacao();
@@ -246,6 +254,8 @@
   function fecharCaixa() {
     caixa.classList.remove("aberta");
     fundo.classList.remove("aberta");
+    document.documentElement.style.overflow = "";
+    document.body.style.overflow = "";
   }
   botao.addEventListener("click", function () {
     if (caixa.classList.contains("aberta")) fecharCaixa();
@@ -256,10 +266,25 @@
   if (/[?&]chat=1/.test(location.search)) abrirCaixa();
   caixa.querySelector("#bp-fechar").addEventListener("click", fecharCaixa);
 
+  function mostrarBotaoPush() {
+    if (assinaturaPush) return;
+    if (!("Notification" in window) || !("PushManager" in window)) return;
+    if (Notification.permission === "denied") return;
+    botaoPush.classList.add("visivel"); // aparece piscando apos o pedido
+  }
+
   botaoPush.addEventListener("click", function () {
     botaoPush.disabled = true;
     botaoPush.textContent = "🔔 Ativando o aviso na tela...";
     prepararPush().then(function (assinatura) {
+      if (!assinatura || !pedidoAtualId) return assinatura;
+      // Anexa a assinatura ao pedido ja criado.
+      return fetch("/.netlify/functions/pedido", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ acao: "push", id: pedidoAtualId, push: assinatura })
+      }).then(function () { return assinatura; }).catch(function () { return assinatura; });
+    }).then(function (assinatura) {
       botaoPush.disabled = false;
       if (assinatura) {
         botaoPush.classList.add("ativo");
@@ -282,18 +307,13 @@
     var produto = campoProduto.value.trim();
     if (produto.length < 3) { campoProduto.focus(); return; }
     botaoEnviar.disabled = true;
-    if ("Notification" in window && Notification.permission === "default")
-      msg("Se o navegador perguntar, permita a notificação: é só pra te " +
-        "avisar na tela quando a oferta estiver pronta.");
-    prepararPush().then(function (push) {
-      return fetch("/.netlify/functions/pedido", {
+    fetch("/.netlify/functions/pedido", {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
-          produto: produto, contato: campoContato.value.trim(), push: push
+          produto: produto, contato: campoContato.value.trim(), push: assinaturaPush
         })
-      });
-    })
+      })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (res) {
         botaoEnviar.disabled = false;
@@ -302,8 +322,10 @@
           return;
         }
         msg(esc(produto), true);
+        pedidoAtualId = res.j.id;
         var temEmail = campoContato.value.trim().length > 0;
         mensagemAutomatica(temEmail);
+        mostrarBotaoPush();
         try {
           localStorage.setItem(CHAVE, JSON.stringify(
             { id: res.j.id, produto: produto, quando: Date.now(), temEmail: temEmail }));
