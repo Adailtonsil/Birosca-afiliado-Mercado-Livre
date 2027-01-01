@@ -850,7 +850,9 @@ function main() {
   const urlsGeradas = [];
   const slugsPorId = {};
   for (const produto of todos) {
-    slugsPorId[produto.id] = gerarSlug(produto.nome);
+    // Slug fixo opcional no seo-conteudo.json: preserva a URL já
+    // publicada/indexada quando o nome do anúncio muda.
+    slugsPorId[produto.id] = seoDoProduto(produto).slug || gerarSlug(produto.nome);
   }
 
   const disponiveis = produtos.filter((p) => !p.indisponivel);
