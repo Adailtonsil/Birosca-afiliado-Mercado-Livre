@@ -1,47 +1,210 @@
 {
-  "executadoEm": "2026-12-31T19:42:39.293Z",
-  "totalProdutos": 24,
+  "executadoEm": "2027-01-01T19:40:57.021Z",
+  "totalProdutos": 34,
   "relatorio": [
+    {
+      "id": 15,
+      "nome": "Joelheira Articulada Suporte Lateral Neoprene Treino Lesões",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
     {
       "id": 16,
       "nome": "Termômetro Infravermelho Sem Contato Digital Medição Rápida Alta Precisão Display Lcd Memória Alarme Sensor Ordertech",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 26,99",
-          "para": "R$ 29,99"
-        }
-      ]
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 13,
+      "nome": "Massageador Pistola Elétrica Profissional Muscular Portátil Aparelho Fisioterapia Corporal, 6 Velocidades 4 Cabeças De Massagem - Micgeek",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 14,
+      "nome": "Kit Saúde Combo 3 Em 1 Aparelho Pressão Oxímetro Termômetro",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 18,
+      "nome": "Frigideira de Cerâmica Luxena 24cm Antiaderente Para Indução e Fogão a Gás Não Gruda Sem Óleo Cor Cinza",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 19,
+      "nome": "Mini Aspirador De Pó Portátil Recarregável Soprador Usb Automotivo 3em1 Sem Fio Premium Vácuo Limpeza Carro Multifuncional Casa Dr Hank",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 3,
+      "nome": "Sacos A Vácuo Kit 10 Unidades Com Bomba Reutilizável",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 17,
+      "nome": "Cortador Fatiador Ralador De Legumes 16 Em 1 Multifuncional",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 20,
+      "nome": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 5,
+      "nome": "Jogo De Lençol Micropercal Macio 400 Fios",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 6,
+      "nome": "Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque de Pluma de Ganso Oaktex Cor Branco",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 21,
+      "nome": "Manta Microfibra Casal Macia Quentinha Antialérgica Cereja",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 25,
+      "nome": "Lanterna A Verdadeira Mais Forte Do Mundo Tática Alcance 3km Super Potente Recarregável Led Alta Potência Zoom Telescópico Usb-c Profissional Militar Camping Pesca Trilha Emergência",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 24,
+      "nome": "Kit de Pesca Completo Pescamping com Vara Telescópica de 1.7 m e Molinete",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 23,
+      "nome": "Kit Ferramenta Estojo Soquetes Chave Catraca Manual 46 Peças",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 22,
+      "nome": "Kit Tábua De Churrasco Personalizada Nome Com Garfo E Faca",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 26,
+      "nome": "Compressor Portátil Car Air Pump Digital Com Visor Para Carro Moto Bike Calibrador De Pneu Multifuncional",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 27,
+      "nome": "Suporte De Celular Veicular Automotivo Universal Ajustável Com Ventosa Painel Vidro Parabrisa Para Gps Encaixe Giratório Articulado Com Trava Automática Anti Queda Para Carro Caminhão Dtimp",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 28,
+      "nome": "Carregador Portátil Power Bank Turbo 20000mah Universal Para iPhone Samsung Motorola Xiaomi 20w Com Display Digital Cor Branco Dtimp",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 29,
+      "nome": "Kit Carregador Veicular Turbo de 87,5W com Cabo USB-C para Carro e Caminhão",
+      "status": "erro_acesso",
+      "detalhe": 403
     },
     {
       "id": 31,
       "nome": "Máscaras De Tratamento Nutrição + Hidratação Stages - Braé",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 78,99",
-          "para": "R$ 89,90"
-        },
-        {
-          "campo": "precoDe",
-          "de": "R$ 143,45",
-          "para": "R$ 181,64"
-        }
-      ]
+      "status": "erro_acesso",
+      "detalhe": 403
     },
     {
       "id": 33,
       "nome": "Escova Secadora Keratin, Mondial, 1300W - ES-11-BI Bivolt",
-      "status": "atualizado",
-      "mudancas": [
-        {
-          "campo": "precoPor",
-          "de": "R$ 132,77",
-          "para": "R$ 132,76"
-        }
-      ]
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 32,
+      "nome": "Kit Protetor Solar Facial L'Oréal Paris Expertise Antirrugas FPS 60, 40g",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 30,
+      "nome": "L'Oréal Paris Revitalift Hialurônico Kit Skincare Anti-Idade, com Sérum Preenchedor 30ml + Creme Facial Noturno, Ácido Hialurônico para Hidratação e Redução de Rugas 49g",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 34,
+      "nome": "Palmilha De Altissimo Conforto 4d Tênis Sapatos Ortopédica",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 35,
+      "nome": "Balança Digital Bioimpedância Profissional smart imc Bluetooth Corporal Aparelho Alta Capacidade aplicativo App para Android e para IOS Balança De Banheiro Academia",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 36,
+      "nome": "Mop Giratório Pro Com Centrífuga Em Aço Inox Preto",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 37,
+      "nome": "Cobre Leito Queen Matelado Dupla Face de Microfibra Preto",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 38,
+      "nome": "Cortina 2,00 x 1,80 Blackout Corta Luz Em Tecido Grosso Casa Laura Enxovais Cor Gelo",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 39,
+      "nome": "Caixa Térmica Praia Campo Cooler Termolar Suv 20 Litros",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 40,
+      "nome": "Parafusadeira Furadeira 48v Profissional 2 Baterias Sem Fio",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 41,
+      "nome": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 42,
+      "nome": "Principia Kit Vitamina C-95 + Sérum Niacinamida",
+      "status": "erro_acesso",
+      "detalhe": 403
+    },
+    {
+      "id": 43,
+      "nome": "Óleo Capilar wella Oil Reflect 30ml",
+      "status": "erro_acesso",
+      "detalhe": 403
     }
   ]
 }
