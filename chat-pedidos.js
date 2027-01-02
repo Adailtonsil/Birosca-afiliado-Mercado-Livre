@@ -232,6 +232,20 @@
     return Promise.race([fluxo, limite]);
   }
 
+  // Anexa a assinatura push ao pedido atual, se houver. Chamado sempre que
+  // a assinatura fica pronta OU um pedido nasce: sem isso, quem envia o
+  // pedido antes de o push terminar de preparar ve "aviso ativado" na tela
+  // mas a assinatura nunca chega ao pedido (falha de 01/01/2027).
+  function anexarPush(assinatura) {
+    if (!assinatura || !pedidoAtualId) return Promise.resolve(assinatura);
+    return fetch("/.netlify/functions/pedido", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ acao: "push", id: pedidoAtualId, push: assinatura })
+    }).then(function () { return assinatura; })
+      .catch(function () { return assinatura; });
+  }
+
   var iniciou = false;
   function abrirCaixa() {
     if (timerFechar) { clearTimeout(timerFechar); timerFechar = null; }
@@ -246,7 +260,7 @@
       iniciou = true;
       if (!restaurar()) saudacao();
       if ("Notification" in window && Notification.permission === "granted") {
-        prepararPush().then(function (assinatura) {
+        prepararPush().then(anexarPush).then(function (assinatura) {
           if (assinatura) {
             botaoPush.classList.add("ativo");
             botaoPush.textContent = "🔔 Aviso na tela ativado ✓";
@@ -288,15 +302,7 @@
   botaoPush.addEventListener("click", function () {
     botaoPush.disabled = true;
     botaoPush.textContent = "🔔 Ativando o aviso na tela...";
-    prepararPush().then(function (assinatura) {
-      if (!assinatura || !pedidoAtualId) return assinatura;
-      // Anexa a assinatura ao pedido ja criado.
-      return fetch("/.netlify/functions/pedido", {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({ acao: "push", id: pedidoAtualId, push: assinatura })
-      }).then(function () { return assinatura; }).catch(function () { return assinatura; });
-    }).then(function (assinatura) {
+    prepararPush().then(anexarPush).then(function (assinatura) {
       botaoPush.disabled = false;
       if (assinatura) {
         botaoPush.classList.add("ativo");
@@ -335,6 +341,7 @@
         }
         msg(esc(produto), true);
         pedidoAtualId = res.j.id;
+        if (assinaturaPush) anexarPush(assinaturaPush);
         var temEmail = campoContato.value.trim().length > 0;
         mensagemAutomatica(temEmail);
         mostrarBotaoPush();
